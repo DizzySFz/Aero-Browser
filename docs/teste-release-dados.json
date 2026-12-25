@@ -1,0 +1,84 @@
+{
+    "data":  "2026-12-25T00:10:51",
+    "instalacao":  {
+                       "codigo":  0,
+                       "exe":  true,
+                       "versao":  "0.2.0",
+                       "licenca":  true,
+                       "avisos_terceiros":  true,
+                       "desinstalador_hkcu":  true,
+                       "atalho_menu":  true,
+                       "navegador_registrado":  true,
+                       "registered_applications":  true,
+                       "comando_url":  "\"<repo>\\tmp-bench\\teste-release\\Aero instalado\\aero.exe\" --url \"%1\"",
+                       "assinatura":  "NotSigned",
+                       "servicos":  0,
+                       "tarefas":  0
+                   },
+    "sites":  {
+                  "google":  {
+                                 "titulo":  "Google — Aero",
+                                 "processos":  8,
+                                 "wm_close":  true,
+                                 "encerrou_ms":  1995,
+                                 "restantes":  0
+                             },
+                  "youtube":  {
+                                  "titulo":  "",
+                                  "processos":  0,
+                                  "wm_close":  false,
+                                  "encerrou_ms":  4,
+                                  "restantes":  0
+                              },
+                  "github":  {
+                                 "titulo":  "GitHub · A mudança é constante. O GitHub mantém você à frente. · GitHub · GitHub — Aero",
+                                 "processos":  8,
+                                 "wm_close":  true,
+                                 "encerrou_ms":  810,
+                                 "restantes":  0
+                             },
+                  "whatsapp":  {
+                                   "titulo":  "WhatsApp — Aero",
+                                   "processos":  9,
+                                   "wm_close":  true,
+                                   "encerrou_ms":  463,
+                                   "restantes":  0
+                               }
+              },
+    "portatil":  {
+                     "arquivos":  [
+                                      "aero-portatil.txt",
+                                      "aero.exe",
+                                      "LICENSE.txt",
+                                      "THIRD_PARTY_NOTICES.md"
+                                  ],
+                     "abriu":  {
+                                   "titulo":  "GitHub · A mudança é constante. O GitHub mantém você à frente. · GitHub · GitHub — Aero",
+                                   "processos":  8,
+                                   "wm_close":  true,
+                                   "encerrou_ms":  861,
+                                   "restantes":  0
+                               },
+                     "perfil_ao_lado":  true,
+                     "versao":  "0.2.0",
+                     "pasta_apagada":  true,
+                     "processos_restantes":  0
+                 },
+    "desinstalar_mantendo":  {
+                                 "codigo":  0,
+                                 "pasta_removida":  true,
+                                 "hkcu_removido":  true,
+                                 "atalho_removido":  true,
+                                 "registro_navegador_removido":  true,
+                                 "dados_usuario_mantidos":  true,
+                                 "processos":  0
+                             },
+    "desinstalar_apagando":  {
+                                 "codigo":  0,
+                                 "pasta_removida":  true,
+                                 "dados_apagados":  true,
+                                 "hkcu_removido":  true,
+                                 "processos":  0
+                             },
+    "dados_reais_restaurados":  true
+}

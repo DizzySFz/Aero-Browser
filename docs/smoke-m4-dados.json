@@ -1,0 +1,86 @@
+[
+    {
+        "caso":  "m4-cert-expirado",
+        "url":  "https://expired.badssl.com/",
+        "pronto_ms":  4801,
+        "captura":  "docs/prints/m4-cert-expirado.png",
+        "largura":  1568,
+        "altura":  985,
+        "fechou_sozinho":  true,
+        "codigo_saida":  null,
+        "processos_aero_restantes":  0,
+        "log_certificado_cancelado":  true
+    },
+    {
+        "caso":  "m4-cert-autoassinado",
+        "url":  "https://self-signed.badssl.com/",
+        "pronto_ms":  14493,
+        "captura":  "docs/prints/m4-cert-autoassinado.png",
+        "largura":  1568,
+        "altura":  985,
+        "fechou_sozinho":  true,
+        "codigo_saida":  null,
+        "processos_aero_restantes":  0,
+        "log_certificado_cancelado":  false
+    },
+    {
+        "caso":  "m4-cert-nome-errado",
+        "url":  "https://wrong.host.badssl.com/",
+        "pronto_ms":  4181,
+        "captura":  "docs/prints/m4-cert-nome-errado.png",
+        "largura":  1568,
+        "altura":  985,
+        "fechou_sozinho":  true,
+        "codigo_saida":  null,
+        "processos_aero_restantes":  0,
+        "log_certificado_cancelado":  false
+    },
+    {
+        "caso":  "m4-cert-valido",
+        "url":  "https://badssl.com/",
+        "pronto_ms":  5513,
+        "captura":  "docs/prints/m4-cert-valido.png",
+        "largura":  1568,
+        "altura":  985,
+        "fechou_sozinho":  true,
+        "codigo_saida":  null,
+        "processos_aero_restantes":  0,
+        "log_certificado_cancelado":  false
+    },
+    {
+        "caso":  "m4-permissao",
+        "url":  "http://127.0.0.1:8794/permissao.html",
+        "pronto_ms":  4562,
+        "captura":  "docs/prints/m4-permissao.png",
+        "largura":  1568,
+        "altura":  985,
+        "fechou_sozinho":  true,
+        "codigo_saida":  null,
+        "processos_aero_restantes":  0,
+        "log_certificado_cancelado":  false
+    },
+    {
+        "caso":  "m4-protocolo",
+        "url":  "http://127.0.0.1:8794/protocolo.html",
+        "pronto_ms":  1437,
+        "captura":  "docs/prints/m4-protocolo.png",
+        "largura":  1568,
+        "altura":  985,
+        "fechou_sozinho":  true,
+        "codigo_saida":  null,
+        "processos_aero_restantes":  0,
+        "log_certificado_cancelado":  false
+    },
+    {
+        "caso":  "m4-protocolo-proibido",
+        "url":  "http://127.0.0.1:8794/proibido.html",
+        "pronto_ms":  1082,
+        "captura":  "docs/prints/m4-protocolo-proibido.png",
+        "largura":  1568,
+        "altura":  985,
+        "fechou_sozinho":  true,
+        "codigo_saida":  null,
+        "processos_aero_restantes":  0,
+        "log_certificado_cancelado":  false
+    }
+]

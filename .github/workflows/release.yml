@@ -1,0 +1,106 @@
+# Build e publicação de uma versão do Aero.
+# Dispara ao enviar uma tag vX.Y.Z (ou manualmente, informando a tag já existente).
+# Gera Aero-Setup-x64.exe, Aero-Portable-x64.zip e SHA256SUMS.txt com o MESMO script
+# usado no PC (scripts/empacotar.ps1) e publica numa GitHub Release da tag.
+# Usa só o token automático do Actions, com permissão mínima; nenhum segredo extra.
+name: Release do Aero
+
+on:
+  push:
+    tags: ["v*.*.*"]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Tag já existente para (re)construir, ex.: v0.2.0"
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Build Windows x64, testes e pacotes
+    runs-on: windows-latest
+    timeout-minutes: 90
+    permissions:
+      contents: write # necessário só para criar a release e anexar os arquivos
+    env:
+      TAG: ${{ github.event_name == 'workflow_dispatch' && inputs.tag || github.ref_name }}
+      CARGO_TERM_COLOR: never
+    steps:
+      - name: Baixar o código da tag
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ env.TAG }}
+          persist-credentials: false
+
+      - name: Conferir a tag
+        shell: pwsh
+        run: |
+          if ($env:TAG -notmatch '^v\d+\.\d+\.\d+$') { throw "Tag inválida: $env:TAG (use vMAIOR.MENOR.CORRECAO)" }
+
+      - name: Cache do Cargo
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: |
+            ~/.cargo/registry/index
+            ~/.cargo/registry/cache
+            ~/.cargo/git/db
+            target
+          key: cargo-windows-1.100.1-${{ hashFiles('Cargo.lock') }}
+          restore-keys: cargo-windows-1.100.1-
+
+      - name: Rust 1.100.1 (mesma versão do PC de desenvolvimento)
+        shell: pwsh
+        run: |
+          rustup toolchain install 1.100.1 --profile minimal
+          rustup default 1.100.1
+          rustc -V
+
+      - name: Inno Setup
+        shell: pwsh
+        run: |
+          choco install innosetup --no-progress -y
+          if ($LASTEXITCODE -ne 0) { throw "Falha ao instalar o Inno Setup" }
+
+      - name: Testes, build e pacotes (scripts/empacotar.ps1)
+        shell: pwsh
+        run: ./scripts/empacotar.ps1 -Versao $env:TAG -Saida dist
+
+      - name: Conferir os 3 arquivos da release
+        shell: pwsh
+        run: |
+          foreach ($n in "Aero-Setup-x64.exe","Aero-Portable-x64.zip","SHA256SUMS.txt") {
+            $f = Join-Path dist $n
+            if (-not (Test-Path $f) -or (Get-Item $f).Length -eq 0) { throw "Falta $n: release não será publicada" }
+          }
+          Get-Content dist/SHA256SUMS.txt
+
+      - name: Publicar a GitHub Release
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $existe = gh release view $env:TAG --repo $env:GITHUB_REPOSITORY 2>$null
+          if ($LASTEXITCODE -eq 0) {
+            gh release upload $env:TAG dist/Aero-Setup-x64.exe dist/Aero-Portable-x64.zip dist/SHA256SUMS.txt --clobber --repo $env:GITHUB_REPOSITORY
+            gh release edit $env:TAG --notes-file dist/notas-da-release.md --repo $env:GITHUB_REPOSITORY
+          } else {
+            gh release create $env:TAG dist/Aero-Setup-x64.exe dist/Aero-Portable-x64.zip dist/SHA256SUMS.txt --title "Aero $($env:TAG.TrimStart('v'))" --notes-file dist/notas-da-release.md --verify-tag --repo $env:GITHUB_REPOSITORY
+          }
+          if ($LASTEXITCODE -ne 0) { throw "Falha ao publicar a release" }
+
+      - name: Conferir a release publicada
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $nomes = gh release view $env:TAG --repo $env:GITHUB_REPOSITORY --json assets --jq '.assets[].name'
+          foreach ($n in "Aero-Setup-x64.exe","Aero-Portable-x64.zip","SHA256SUMS.txt") {
+            if ($nomes -notcontains $n) { throw "A release ficou sem $n" }
+          }
+          Write-Host "Release $env:TAG publicada com os 3 arquivos."

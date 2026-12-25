@@ -1,0 +1,116 @@
+{
+  "telemetria": {
+    "crates_de_rede_no_cargo_lock": [],
+    "urls_externas_nao_previstas": [
+      {
+        "arquivo": "crates\\aero-core\\src\\blocker.rs",
+        "linha": 118,
+        "host": "www.googletagmanager.com"
+      },
+      {
+        "arquivo": "crates\\aero-core\\src\\blocker.rs",
+        "linha": 123,
+        "host": "googleads.g.doubleclick.net"
+      },
+      {
+        "arquivo": "crates\\aero-core\\src\\blocker.rs",
+        "linha": 128,
+        "host": "www.google-analytics.com"
+      },
+      {
+        "arquivo": "crates\\aero-core\\src\\data.rs",
+        "linha": 365,
+        "host": "rust-lang.org"
+      },
+      {
+        "arquivo": "crates\\aero-core\\src\\import.rs",
+        "linha": 324,
+        "host": "rust-lang.org"
+      },
+      {
+        "arquivo": "crates\\aero-core\\src\\import.rs",
+        "linha": 334,
+        "host": "rust-lang.org"
+      },
+      {
+        "arquivo": "crates\\aero-core\\src\\import.rs",
+        "linha": 350,
+        "host": "rust-lang.org"
+      },
+      {
+        "arquivo": "crates\\aero-core\\src\\import.rs",
+        "linha": 372,
+        "host": "rust-lang.org"
+      },
+      {
+        "arquivo": "crates\\aero-core\\src\\import.rs",
+        "linha": 377,
+        "host": "rust-lang.org"
+      },
+      {
+        "arquivo": "crates\\aero-core\\src\\nav.rs",
+        "linha": 193,
+        "host": "www.github.com"
+      },
+      {
+        "arquivo": "crates\\aero-core\\src\\storage.rs",
+        "linha": 515,
+        "host": "rust-lang.org"
+      },
+      {
+        "arquivo": "crates\\aero-core\\src\\tab.rs",
+        "linha": 336,
+        "host": "rust-lang.org"
+      },
+      {
+        "arquivo": "crates\\aero-core\\src\\tab.rs",
+        "linha": 341,
+        "host": "rust-lang.org"
+      },
+      {
+        "arquivo": "crates\\aero-core\\src\\tab.rs",
+        "linha": 347,
+        "host": "a.com"
+      },
+      {
+        "arquivo": "crates\\aero-core\\src\\tab.rs",
+        "linha": 348,
+        "host": "b.com"
+      },
+      {
+        "arquivo": "crates\\aero-core\\src\\tab.rs",
+        "linha": 349,
+        "host": "c.com"
+      },
+      {
+        "arquivo": "crates\\aero-core\\src\\tab.rs",
+        "linha": 361,
+        "host": "youtube.com"
+      },
+      {
+        "arquivo": "crates\\aero\\assets\\shell.js",
+        "linha": 1486,
+        "host": ""
+      },
+      {
+        "arquivo": "crates\\aero\\assets\\shell.js",
+        "linha": 1646,
+        "host": ""
+      }
+    ],
+    "apis_de_rede_na_casca": []
+  },
+  "acessibilidade": {
+    "botoes_sem_nome_acessivel": [],
+    "campos_sem_rotulo": [],
+    "switches_sem_aria_checked": [],
+    "verificacoes": {
+      "prefers_reduced_motion": true,
+      "focus_visible_no_css": true,
+      "html_lang_pt_br": true,
+      "dialogo_com_aria_labelledby": true,
+      "painel_erro_aria_live": true
+    }
+  },
+  "observacao": "Análise estática. Não substitui teste manual com Narrador/NVDA e teclado."
+}

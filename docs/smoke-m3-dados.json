@@ -1,0 +1,74 @@
+{
+    "migracao_exit_code":  0,
+    "migracao_db_existe":  true,
+    "migracao_backup_existe":  true,
+    "migracao_legado_renomeado":  true,
+    "migracao_db":  {
+                        "schema_version":  1,
+                        "meta":  [
+                                     [
+                                         "next_id",
+                                         "42"
+                                     ]
+                                 ],
+                        "bookmarks":  2,
+                        "reading_list":  1,
+                        "history":  2,
+                        "downloads":  1,
+                        "privacy_stats":  1,
+                        "site_permissions":  0,
+                        "vault_entries":  0,
+                        "downloads_rows":  [
+                                               {
+                                                   "filename":  "manual.pdf",
+                                                   "state":  "concluido",
+                                                   "received":  100,
+                                                   "total":  100,
+                                                   "path":  "%USERPROFILE%\\Downloads\\manual.pdf"
+                                               }
+                                           ],
+                        "vault_domains":  [
+
+                                          ]
+                    },
+    "migracao_orkfos":  0,
+    "download_exit_code":  0,
+    "download_arquivo_existe":  true,
+    "download_arquivo_bytes":  1048576,
+    "download_hash_igual":  true,
+    "download_db":  {
+                        "schema_version":  1,
+                        "meta":  [
+                                     [
+                                         "next_id",
+                                         "2"
+                                     ]
+                                 ],
+                        "bookmarks":  0,
+                        "reading_list":  0,
+                        "history":  1,
+                        "downloads":  1,
+                        "privacy_stats":  0,
+                        "site_permissions":  0,
+                        "vault_entries":  0,
+                        "downloads_rows":  [
+                                               {
+                                                   "filename":  "teste-aero.bin",
+                                                   "state":  "concluido",
+                                                   "received":  1048576,
+                                                   "total":  1048576,
+                                                   "path":  "<repo>\\tmp-bench\\m3-smoke-download\\Downloads\\teste-aero.bin"
+                                               }
+                                           ],
+                        "vault_domains":  [
+
+                                          ]
+                    },
+    "download_orfos":  0,
+    "limpar_exit_code":  0,
+    "limpar_downloads_count":  0,
+    "limpar_arquivo_preservado":  true,
+    "limpar_orfos":  0,
+    "privada_exit_code":  0,
+    "privada_perfis_temporarios_novos":  0
+}

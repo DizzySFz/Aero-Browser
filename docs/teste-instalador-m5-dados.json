@@ -1,0 +1,36 @@
+{
+    "instalar_codigo":  0,
+    "instalar_ms":  2271,
+    "exe_instalado":  true,
+    "versao_instalada":  "0.2.0",
+    "desinstalador_registrado_hkcu":  true,
+    "atalho_menu_iniciar":  true,
+    "servicos_aero":  0,
+    "tarefas_agendadas_aero":  0,
+    "abriu_pronto_ms":  2484,
+    "fechou_codigo":  0,
+    "processos_aero_apos_fechar":  0,
+    "antigo_limpo_na_abertura":  true,
+    "upd_sem_hash":  {
+                         "saida":  "Atualização recusada: Falta o arquivo .sha256 ao lado do executável. Sem ele o Aero não instala.",
+                         "codigo":  2
+                     },
+    "upd_sem_hash_exe_intacto":  true,
+    "upd_hash_errado":  {
+                            "saida":  "Atualização recusada: O hash SHA-256 não confere: o arquivo pode estar corrompido ou adulterado.",
+                            "codigo":  2
+                        },
+    "upd_hash_errado_exe_intacto":  true,
+    "upd_hash_certo":  {
+                           "saida":  "Atualização instalada. SHA-256 B3887B2F207AC6F2813AD64C991A406BFB9E2B4D652305C4A5C1E33D8AC495BE (5930496 bytes, assinada: false)",
+                           "codigo":  0
+                       },
+    "upd_exe_trocado":  true,
+    "upd_antigo_guardado":  true,
+    "desinstalar_codigo":  0,
+    "pasta_app_removida":  true,
+    "sobras_na_pasta":  null,
+    "desinstalador_removido_hkcu":  true,
+    "atalho_removido":  true,
+    "processos_aero_restantes":  0
+}

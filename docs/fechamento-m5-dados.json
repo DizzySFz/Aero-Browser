@@ -1,0 +1,23 @@
+[
+    {
+        "rodada":  1,
+        "processos":  17,
+        "wm_close_enviado":  true,
+        "todos_encerrados_ms":  3339,
+        "restantes_apos_10s":  0
+    },
+    {
+        "rodada":  2,
+        "processos":  17,
+        "wm_close_enviado":  true,
+        "todos_encerrados_ms":  616,
+        "restantes_apos_10s":  0
+    },
+    {
+        "rodada":  3,
+        "processos":  17,
+        "wm_close_enviado":  true,
+        "todos_encerrados_ms":  759,
+        "restantes_apos_10s":  0
+    }
+]

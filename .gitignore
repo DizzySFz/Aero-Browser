@@ -1,0 +1,18 @@
+/target/
+/tmp-bench/
+/entregas/
+/dist/
+*.log
+*.pdb
+*.exe
+*.zip
+.DS_Store
+Thumbs.db
+# Perfis, cofres e segredos nunca vão para o repositório
+perfil/
+Perfil/
+*.db
+*.key
+*.pem
+*.pfx
+.env

@@ -1,0 +1,34 @@
+#pragma code_page(65001)
+#include "versao.h"
+
+1 ICON "aero.ico"
+1 24 "aero.manifest"
+
+1 VERSIONINFO
+FILEVERSION     AERO_VER_NUM
+PRODUCTVERSION  AERO_VER_NUM
+FILEFLAGSMASK   0x3fL
+FILEFLAGS       0x0L
+FILEOS          0x00040004L
+FILETYPE        0x00000001L
+FILESUBTYPE     0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "041604B0"
+        BEGIN
+            VALUE "CompanyName",      "Projeto Aero"
+            VALUE "FileDescription",  "Navegador Aero"
+            VALUE "FileVersion",      AERO_VER_FILE
+            VALUE "InternalName",     "aero"
+            VALUE "LegalCopyright",   "João Victor (CamposDev) e colaboradores do Projeto Aero (MIT)"
+            VALUE "OriginalFilename", "aero.exe"
+            VALUE "ProductName",      "Aero"
+            VALUE "ProductVersion",   AERO_VER_STR
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0416, 1200
+    END
+END

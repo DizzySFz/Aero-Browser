@@ -1,0 +1,947 @@
+{
+    "data":  "2026-12-23T23:16:11",
+    "maquina":  {
+                    "so":  "Microsoft Windows NT 10.0.26200.0",
+                    "cpu":  "Intel(R) Core(TM) i5-2400 CPU @ 3.10GHz",
+                    "ram_gb":  15.89
+                },
+    "pagina_teste":  "http://127.0.0.1:8766/teste.html?aba=N (3 rastreadores + 2 divs .ad-banner/.adsbygoogle)",
+    "espera_segundos":  14,
+    "resumo":  [
+                   {
+                       "cenario":  "1-aba-ativa",
+                       "repeticoes":  3,
+                       "abertura_ms_mediana":  1052,
+                       "ws_mb_mediana":  402.48,
+                       "pm_mb_mediana":  130.97,
+                       "processos_mediana":  8,
+                       "bloqueados_mediana":  3,
+                       "historico_mediana":  1,
+                       "orfaos_total":  0
+                   },
+                   {
+                       "cenario":  "10-abas-sem-suspensao",
+                       "repeticoes":  3,
+                       "abertura_ms_mediana":  2149,
+                       "ws_mb_mediana":  882.04,
+                       "pm_mb_mediana":  312.59,
+                       "processos_mediana":  17,
+                       "bloqueados_mediana":  30,
+                       "historico_mediana":  10,
+                       "orfaos_total":  0
+                   },
+                   {
+                       "cenario":  "10-abas-com-suspensao",
+                       "repeticoes":  3,
+                       "abertura_ms_mediana":  2162,
+                       "ws_mb_mediana":  633.99,
+                       "pm_mb_mediana":  313.46,
+                       "processos_mediana":  17,
+                       "bloqueados_mediana":  30,
+                       "historico_mediana":  10,
+                       "orfaos_total":  0
+                   }
+               ],
+    "rodadas":  [
+                    {
+                        "cenario":  "1-aba-ativa",
+                        "abas":  1,
+                        "suspensao":  true,
+                        "open_ms":  1052,
+                        "ready_seen":  true,
+                        "ws_mb":  402.48,
+                        "pm_mb":  130.12,
+                        "proc_count":  8,
+                        "close_ms":  106,
+                        "orphan_count":  0,
+                        "blocked_total":  3,
+                        "history_count":  1,
+                        "processes":  [
+                                          {
+                                              "pid":  8624,
+                                              "name":  "aero",
+                                              "ws_mb":  23.14,
+                                              "pm_mb":  3.79
+                                          },
+                                          {
+                                              "pid":  11984,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  105.75,
+                                              "pm_mb":  31.31
+                                          },
+                                          {
+                                              "pid":  2204,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  9.81,
+                                              "pm_mb":  2.28
+                                          },
+                                          {
+                                              "pid":  7044,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  38.01,
+                                              "pm_mb":  10.65
+                                          },
+                                          {
+                                              "pid":  13732,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  98.35,
+                                              "pm_mb":  34.07
+                                          },
+                                          {
+                                              "pid":  1236,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  19.12,
+                                              "pm_mb":  6.85
+                                          },
+                                          {
+                                              "pid":  6956,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  57.16,
+                                              "pm_mb":  22.55
+                                          },
+                                          {
+                                              "pid":  9964,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  51.14,
+                                              "pm_mb":  18.61
+                                          }
+                                      ]
+                    },
+                    {
+                        "cenario":  "10-abas-sem-suspensao",
+                        "abas":  10,
+                        "suspensao":  false,
+                        "open_ms":  2099,
+                        "ready_seen":  true,
+                        "ws_mb":  882.04,
+                        "pm_mb":  311.68,
+                        "proc_count":  17,
+                        "close_ms":  219,
+                        "orphan_count":  0,
+                        "blocked_total":  30,
+                        "history_count":  10,
+                        "processes":  [
+                                          {
+                                              "pid":  16296,
+                                              "name":  "aero",
+                                              "ws_mb":  24.33,
+                                              "pm_mb":  5.27
+                                          },
+                                          {
+                                              "pid":  16152,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  120.41,
+                                              "pm_mb":  45.64
+                                          },
+                                          {
+                                              "pid":  16628,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  9.84,
+                                              "pm_mb":  2.3
+                                          },
+                                          {
+                                              "pid":  8356,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  38.99,
+                                              "pm_mb":  11.54
+                                          },
+                                          {
+                                              "pid":  16936,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  144.27,
+                                              "pm_mb":  36.05
+                                          },
+                                          {
+                                              "pid":  17256,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  19.39,
+                                              "pm_mb":  7.05
+                                          },
+                                          {
+                                              "pid":  9044,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  62.22,
+                                              "pm_mb":  24.49
+                                          },
+                                          {
+                                              "pid":  12016,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  50.8,
+                                              "pm_mb":  18.42
+                                          },
+                                          {
+                                              "pid":  4540,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  45.69,
+                                              "pm_mb":  17.62
+                                          },
+                                          {
+                                              "pid":  9204,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  45.72,
+                                              "pm_mb":  17.64
+                                          },
+                                          {
+                                              "pid":  13360,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  45.73,
+                                              "pm_mb":  18.64
+                                          },
+                                          {
+                                              "pid":  2220,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  45.74,
+                                              "pm_mb":  17.66
+                                          },
+                                          {
+                                              "pid":  17324,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  46.22,
+                                              "pm_mb":  18.02
+                                          },
+                                          {
+                                              "pid":  16396,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  45.67,
+                                              "pm_mb":  17.57
+                                          },
+                                          {
+                                              "pid":  6368,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  45.66,
+                                              "pm_mb":  17.58
+                                          },
+                                          {
+                                              "pid":  4368,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  45.66,
+                                              "pm_mb":  17.57
+                                          },
+                                          {
+                                              "pid":  17188,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  45.69,
+                                              "pm_mb":  18.6
+                                          }
+                                      ]
+                    },
+                    {
+                        "cenario":  "10-abas-com-suspensao",
+                        "abas":  10,
+                        "suspensao":  true,
+                        "open_ms":  2241,
+                        "ready_seen":  true,
+                        "ws_mb":  633.99,
+                        "pm_mb":  319.7,
+                        "proc_count":  17,
+                        "close_ms":  214,
+                        "orphan_count":  0,
+                        "blocked_total":  30,
+                        "history_count":  10,
+                        "processes":  [
+                                          {
+                                              "pid":  15856,
+                                              "name":  "aero",
+                                              "ws_mb":  24.39,
+                                              "pm_mb":  5.25
+                                          },
+                                          {
+                                              "pid":  2952,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  120.59,
+                                              "pm_mb":  45.6
+                                          },
+                                          {
+                                              "pid":  3688,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  9.84,
+                                              "pm_mb":  2.31
+                                          },
+                                          {
+                                              "pid":  15488,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  146.79,
+                                              "pm_mb":  38.95
+                                          },
+                                          {
+                                              "pid":  11248,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  39.23,
+                                              "pm_mb":  11.69
+                                          },
+                                          {
+                                              "pid":  16684,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  19.4,
+                                              "pm_mb":  7.07
+                                          },
+                                          {
+                                              "pid":  14156,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  64.86,
+                                              "pm_mb":  26.96
+                                          },
+                                          {
+                                              "pid":  16324,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  51.14,
+                                              "pm_mb":  19.49
+                                          },
+                                          {
+                                              "pid":  7764,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  15.93,
+                                              "pm_mb":  18.46
+                                          },
+                                          {
+                                              "pid":  16756,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  16.07,
+                                              "pm_mb":  17.36
+                                          },
+                                          {
+                                              "pid":  16732,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  15.99,
+                                              "pm_mb":  18.37
+                                          },
+                                          {
+                                              "pid":  9120,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  16.05,
+                                              "pm_mb":  18.36
+                                          },
+                                          {
+                                              "pid":  4880,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  16.04,
+                                              "pm_mb":  18.38
+                                          },
+                                          {
+                                              "pid":  5308,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  15.99,
+                                              "pm_mb":  17.37
+                                          },
+                                          {
+                                              "pid":  16984,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  16.07,
+                                              "pm_mb":  18.4
+                                          },
+                                          {
+                                              "pid":  13328,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  16.06,
+                                              "pm_mb":  18.37
+                                          },
+                                          {
+                                              "pid":  6168,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  29.56,
+                                              "pm_mb":  17.32
+                                          }
+                                      ]
+                    },
+                    {
+                        "cenario":  "1-aba-ativa",
+                        "abas":  1,
+                        "suspensao":  true,
+                        "open_ms":  1105,
+                        "ready_seen":  true,
+                        "ws_mb":  402.42,
+                        "pm_mb":  132.15,
+                        "proc_count":  8,
+                        "close_ms":  107,
+                        "orphan_count":  0,
+                        "blocked_total":  3,
+                        "history_count":  1,
+                        "processes":  [
+                                          {
+                                              "pid":  17308,
+                                              "name":  "aero",
+                                              "ws_mb":  23.18,
+                                              "pm_mb":  3.97
+                                          },
+                                          {
+                                              "pid":  16288,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  105.63,
+                                              "pm_mb":  32.26
+                                          },
+                                          {
+                                              "pid":  12372,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  9.82,
+                                              "pm_mb":  2.28
+                                          },
+                                          {
+                                              "pid":  13928,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  98.27,
+                                              "pm_mb":  34.01
+                                          },
+                                          {
+                                              "pid":  11696,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  37.91,
+                                              "pm_mb":  10.56
+                                          },
+                                          {
+                                              "pid":  5552,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  19.15,
+                                              "pm_mb":  6.86
+                                          },
+                                          {
+                                              "pid":  16468,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  57.25,
+                                              "pm_mb":  22.55
+                                          },
+                                          {
+                                              "pid":  16348,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  51.22,
+                                              "pm_mb":  19.66
+                                          }
+                                      ]
+                    },
+                    {
+                        "cenario":  "10-abas-sem-suspensao",
+                        "abas":  10,
+                        "suspensao":  false,
+                        "open_ms":  2149,
+                        "ready_seen":  true,
+                        "ws_mb":  884.49,
+                        "pm_mb":  312.59,
+                        "proc_count":  17,
+                        "close_ms":  204,
+                        "orphan_count":  0,
+                        "blocked_total":  30,
+                        "history_count":  10,
+                        "processes":  [
+                                          {
+                                              "pid":  2772,
+                                              "name":  "aero",
+                                              "ws_mb":  24.31,
+                                              "pm_mb":  5.22
+                                          },
+                                          {
+                                              "pid":  13548,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  121.75,
+                                              "pm_mb":  45.95
+                                          },
+                                          {
+                                              "pid":  7896,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  9.85,
+                                              "pm_mb":  2.32
+                                          },
+                                          {
+                                              "pid":  8624,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  143.54,
+                                              "pm_mb":  35.24
+                                          },
+                                          {
+                                              "pid":  14504,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  40.53,
+                                              "pm_mb":  11.57
+                                          },
+                                          {
+                                              "pid":  1020,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  19.46,
+                                              "pm_mb":  7.09
+                                          },
+                                          {
+                                              "pid":  4540,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  62.69,
+                                              "pm_mb":  25.96
+                                          },
+                                          {
+                                              "pid":  5636,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  50.73,
+                                              "pm_mb":  18.35
+                                          },
+                                          {
+                                              "pid":  13340,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  45.66,
+                                              "pm_mb":  17.57
+                                          },
+                                          {
+                                              "pid":  14248,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  45.74,
+                                              "pm_mb":  17.6
+                                          },
+                                          {
+                                              "pid":  9100,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  45.7,
+                                              "pm_mb":  18.57
+                                          },
+                                          {
+                                              "pid":  13240,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  45.7,
+                                              "pm_mb":  17.64
+                                          },
+                                          {
+                                              "pid":  4232,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  45.73,
+                                              "pm_mb":  18.61
+                                          },
+                                          {
+                                              "pid":  2972,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  45.7,
+                                              "pm_mb":  17.62
+                                          },
+                                          {
+                                              "pid":  10696,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  45.99,
+                                              "pm_mb":  18
+                                          },
+                                          {
+                                              "pid":  9084,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  45.71,
+                                              "pm_mb":  17.62
+                                          },
+                                          {
+                                              "pid":  16684,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  45.72,
+                                              "pm_mb":  17.66
+                                          }
+                                      ]
+                    },
+                    {
+                        "cenario":  "10-abas-com-suspensao",
+                        "abas":  10,
+                        "suspensao":  true,
+                        "open_ms":  2162,
+                        "ready_seen":  true,
+                        "ws_mb":  637.25,
+                        "pm_mb":  313.46,
+                        "proc_count":  17,
+                        "close_ms":  215,
+                        "orphan_count":  0,
+                        "blocked_total":  30,
+                        "history_count":  10,
+                        "processes":  [
+                                          {
+                                              "pid":  11444,
+                                              "name":  "aero",
+                                              "ws_mb":  24.39,
+                                              "pm_mb":  5.27
+                                          },
+                                          {
+                                              "pid":  17204,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  124.59,
+                                              "pm_mb":  45.29
+                                          },
+                                          {
+                                              "pid":  4960,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  9.84,
+                                              "pm_mb":  2.31
+                                          },
+                                          {
+                                              "pid":  8240,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  39.24,
+                                              "pm_mb":  11.74
+                                          },
+                                          {
+                                              "pid":  11080,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  145.93,
+                                              "pm_mb":  37.68
+                                          },
+                                          {
+                                              "pid":  15904,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  19.43,
+                                              "pm_mb":  7.07
+                                          },
+                                          {
+                                              "pid":  5700,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  65.02,
+                                              "pm_mb":  27.14
+                                          },
+                                          {
+                                              "pid":  15264,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  50.94,
+                                              "pm_mb":  18.43
+                                          },
+                                          {
+                                              "pid":  10088,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  15.98,
+                                              "pm_mb":  18.51
+                                          },
+                                          {
+                                              "pid":  16008,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  16.1,
+                                              "pm_mb":  17.44
+                                          },
+                                          {
+                                              "pid":  13564,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  16.06,
+                                              "pm_mb":  18.38
+                                          },
+                                          {
+                                              "pid":  8344,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  16.06,
+                                              "pm_mb":  17.4
+                                          },
+                                          {
+                                              "pid":  14132,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  16.08,
+                                              "pm_mb":  17.42
+                                          },
+                                          {
+                                              "pid":  17124,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  16,
+                                              "pm_mb":  17.35
+                                          },
+                                          {
+                                              "pid":  2984,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  16.01,
+                                              "pm_mb":  17.35
+                                          },
+                                          {
+                                              "pid":  13920,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  15.99,
+                                              "pm_mb":  17.38
+                                          },
+                                          {
+                                              "pid":  5244,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  29.6,
+                                              "pm_mb":  17.32
+                                          }
+                                      ]
+                    },
+                    {
+                        "cenario":  "1-aba-ativa",
+                        "abas":  1,
+                        "suspensao":  true,
+                        "open_ms":  1007,
+                        "ready_seen":  true,
+                        "ws_mb":  403.55,
+                        "pm_mb":  130.97,
+                        "proc_count":  8,
+                        "close_ms":  114,
+                        "orphan_count":  0,
+                        "blocked_total":  3,
+                        "history_count":  1,
+                        "processes":  [
+                                          {
+                                              "pid":  11188,
+                                              "name":  "aero",
+                                              "ws_mb":  23.13,
+                                              "pm_mb":  3.79
+                                          },
+                                          {
+                                              "pid":  15488,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  105.8,
+                                              "pm_mb":  31.3
+                                          },
+                                          {
+                                              "pid":  2952,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  9.81,
+                                              "pm_mb":  2.28
+                                          },
+                                          {
+                                              "pid":  16528,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  99.11,
+                                              "pm_mb":  34.81
+                                          },
+                                          {
+                                              "pid":  11984,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  37.95,
+                                              "pm_mb":  10.61
+                                          },
+                                          {
+                                              "pid":  16496,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  19.12,
+                                              "pm_mb":  6.87
+                                          },
+                                          {
+                                              "pid":  15480,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  57.38,
+                                              "pm_mb":  21.65
+                                          },
+                                          {
+                                              "pid":  684,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  51.24,
+                                              "pm_mb":  19.66
+                                          }
+                                      ]
+                    },
+                    {
+                        "cenario":  "10-abas-sem-suspensao",
+                        "abas":  10,
+                        "suspensao":  false,
+                        "open_ms":  2335,
+                        "ready_seen":  true,
+                        "ws_mb":  880.94,
+                        "pm_mb":  313.57,
+                        "proc_count":  17,
+                        "close_ms":  215,
+                        "orphan_count":  0,
+                        "blocked_total":  30,
+                        "history_count":  10,
+                        "processes":  [
+                                          {
+                                              "pid":  15420,
+                                              "name":  "aero",
+                                              "ws_mb":  24.35,
+                                              "pm_mb":  6.25
+                                          },
+                                          {
+                                              "pid":  11164,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  120.37,
+                                              "pm_mb":  45.52
+                                          },
+                                          {
+                                              "pid":  17328,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  9.84,
+                                              "pm_mb":  2.31
+                                          },
+                                          {
+                                              "pid":  17152,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  38.95,
+                                              "pm_mb":  11.49
+                                          },
+                                          {
+                                              "pid":  15600,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  143.41,
+                                              "pm_mb":  34.23
+                                          },
+                                          {
+                                              "pid":  15368,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  19.43,
+                                              "pm_mb":  7.09
+                                          },
+                                          {
+                                              "pid":  13328,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  62.49,
+                                              "pm_mb":  24.8
+                                          },
+                                          {
+                                              "pid":  2112,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  50.75,
+                                              "pm_mb":  19.38
+                                          },
+                                          {
+                                              "pid":  8356,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  45.71,
+                                              "pm_mb":  17.62
+                                          },
+                                          {
+                                              "pid":  14732,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  45.69,
+                                              "pm_mb":  18.62
+                                          },
+                                          {
+                                              "pid":  16868,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  45.71,
+                                              "pm_mb":  18.6
+                                          },
+                                          {
+                                              "pid":  4268,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  45.68,
+                                              "pm_mb":  18.59
+                                          },
+                                          {
+                                              "pid":  13456,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  45.69,
+                                              "pm_mb":  17.61
+                                          },
+                                          {
+                                              "pid":  5860,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  45.7,
+                                              "pm_mb":  18.62
+                                          },
+                                          {
+                                              "pid":  16548,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  45.73,
+                                              "pm_mb":  17.61
+                                          },
+                                          {
+                                              "pid":  15744,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  45.72,
+                                              "pm_mb":  17.63
+                                          },
+                                          {
+                                              "pid":  6648,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  45.73,
+                                              "pm_mb":  17.61
+                                          }
+                                      ]
+                    },
+                    {
+                        "cenario":  "10-abas-com-suspensao",
+                        "abas":  10,
+                        "suspensao":  true,
+                        "open_ms":  2121,
+                        "ready_seen":  true,
+                        "ws_mb":  630.02,
+                        "pm_mb":  310.59,
+                        "proc_count":  17,
+                        "close_ms":  204,
+                        "orphan_count":  0,
+                        "blocked_total":  30,
+                        "history_count":  10,
+                        "processes":  [
+                                          {
+                                              "pid":  4408,
+                                              "name":  "aero",
+                                              "ws_mb":  24.41,
+                                              "pm_mb":  5.52
+                                          },
+                                          {
+                                              "pid":  9872,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  120.49,
+                                              "pm_mb":  44.55
+                                          },
+                                          {
+                                              "pid":  9612,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  9.83,
+                                              "pm_mb":  2.3
+                                          },
+                                          {
+                                              "pid":  7764,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  144.27,
+                                              "pm_mb":  36.08
+                                          },
+                                          {
+                                              "pid":  16580,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  38.82,
+                                              "pm_mb":  11.34
+                                          },
+                                          {
+                                              "pid":  9068,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  19.39,
+                                              "pm_mb":  7.05
+                                          },
+                                          {
+                                              "pid":  11552,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  64.77,
+                                              "pm_mb":  26.85
+                                          },
+                                          {
+                                              "pid":  16692,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  50.65,
+                                              "pm_mb":  19.26
+                                          },
+                                          {
+                                              "pid":  7116,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  15.86,
+                                              "pm_mb":  17.34
+                                          },
+                                          {
+                                              "pid":  16496,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  16.04,
+                                              "pm_mb":  17.39
+                                          },
+                                          {
+                                              "pid":  8276,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  15.91,
+                                              "pm_mb":  18.35
+                                          },
+                                          {
+                                              "pid":  16432,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  16,
+                                              "pm_mb":  17.4
+                                          },
+                                          {
+                                              "pid":  6872,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  16.04,
+                                              "pm_mb":  17.79
+                                          },
+                                          {
+                                              "pid":  11232,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  15.99,
+                                              "pm_mb":  17.33
+                                          },
+                                          {
+                                              "pid":  17140,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  15.95,
+                                              "pm_mb":  17.34
+                                          },
+                                          {
+                                              "pid":  13308,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  15.98,
+                                              "pm_mb":  17.35
+                                          },
+                                          {
+                                              "pid":  9540,
+                                              "name":  "msedgewebview2",
+                                              "ws_mb":  29.59,
+                                              "pm_mb":  17.34
+                                          }
+                                      ]
+                    }
+                ]
+}

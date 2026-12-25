@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline';">
+  <title>Nova aba — Aero</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f8fa;
+      --surface: #ffffff;
+      --border: #d8dee4;
+      --text: #1f2328;
+      --muted: #59636e;
+      --accent: #0f766e;
+      --accent-hover: #0d9488;
+      --accent-text: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111418;
+        --surface: #1b2027;
+        --border: #303742;
+        --text: #eaeef2;
+        --muted: #9aa4b2;
+        --accent: #14b8a6;
+        --accent-hover: #2dd4bf;
+        --accent-text: #0b1416;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+    }
+    main {
+      width: min(560px, 92vw);
+      text-align: center;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 2rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+    .sub {
+      margin: 0 0 28px;
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+    form {
+      display: flex;
+      gap: 8px;
+    }
+    input {
+      flex: 1;
+      height: 44px;
+      padding: 0 16px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.98rem;
+      outline: none;
+    }
+    input:focus-visible {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 28%, transparent);
+    }
+    button {
+      height: 44px;
+      padding: 0 20px;
+      border: none;
+      border-radius: 10px;
+      background: var(--accent);
+      color: var(--accent-text);
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button:hover { background: var(--accent-hover); }
+    button:focus-visible {
+      outline: 2px solid var(--text);
+      outline-offset: 2px;
+    }
+    .meta {
+      margin-top: 24px;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Aero</h1>
+    <p class="sub">Navegador leve em Rust com WebView2 do sistema — sem telemetria, sem notícias, sem distrações.</p>
+    <form id="f">
+      <input id="q" type="text" placeholder="Pesquisar ou digitar endereço" aria-label="Pesquisar ou digitar endereço" autocomplete="off">
+      <button type="submit">Ir</button>
+    </form>
+    <p class="meta">M0 — Fundação e prova de leveza</p>
+  </main>
+  <script>
+    document.getElementById('f').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var raw = document.getElementById('q').value.trim();
+      if (!raw) return;
+      if (/^https?:\/\//i.test(raw)) {
+        location.href = raw;
+      } else if (!/\s/.test(raw) && raw.includes('.')) {
+        location.href = 'https://' + raw;
+      } else {
+        location.href = 'https://duckduckgo.com/?q=' + encodeURIComponent(raw);
+      }
+    });
+  </script>
+</body>
+</html>
