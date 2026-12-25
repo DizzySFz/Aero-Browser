@@ -116,7 +116,7 @@ function Run-Case([string]$Browser, [string]$Case, [int]$Rep, [string[]]$Urls, [
 function Run-Once([string]$Browser, [string]$Case, [int]$Rep, [string[]]$Urls, [int]$SettleSec, [int]$CpuSec, [string]$AeroExtra = "", [int]$Try = 1) {
     $prof = [IO.Path]::GetFullPath((Join-Path $work "$Browser-$Case-$Rep-t$Try"))
     if ($Browser -eq "aero") {
-        $a = "--user-data-dir `"$prof`" --url `"$($Urls[0])`" $AeroExtra"
+        $a = "--user-data-dir `"$prof`" --url `"$($Urls[0])`" --sem-verificar-atualizacao $AeroExtra"
         for ($k = 1; $k -lt $Urls.Count; $k++) { $a += " --extra-url `"$($Urls[$k])`"" }
         $exe = $AeroExe
     } else {

@@ -1,0 +1,46 @@
+{
+    "data":  "2026-12-25T00:39:28",
+    "antiga":  {
+                   "codigo":  0,
+                   "versao":  "0.1.9"
+               },
+    "perfil_antes":  {
+                         "sessao_sha256":  "A4C8EE62A193F1D197583C583A419CE661021FCF3C5C235D36E536EE2D2D1976",
+                         "db_sha256":  "14BC4D458302FA14609C25F342ADC22DC56A7559ADFDFEEB3A37831E91B3B7E1",
+                         "config_sha256":  "4016A21E39880EF0EB26CA9BBBBA451CC10987C04C96703D7C3A0C471335DF93",
+                         "abas_sessao":  [
+                                             "https://example.com/",
+                                             "https://www.rust-lang.org/"
+                                         ]
+                     },
+    "aviso_na_tela":  true,
+    "download":  {
+                     "codigo":  10,
+                     "saida":  "Nova versão 0.2.1 (3975249 bytes): https://github.com/DizzySFz/Aero-Browser/releases/download/v0.2.1/Aero-Setup-x64.exe\r\nBaixado e conferido: %USERPROFILE%\\AppData\\Local\\Temp\\AeroAtualizacao\\Aero-Setup-x64.exe",
+                     "arquivo_existe":  true,
+                     "sha256":  "695BCC142B2CE4AC9674CB83ECF19C76E0896A9926371C187A9F95207DCA2C8F"
+                 },
+    "instalacao_nova":  {
+                            "codigo":  0,
+                            "versao":  "0.2.1",
+                            "mesma_pasta":  true,
+                            "aero_reaberto":  false
+                        },
+    "perfil_depois_instalar":  {
+                                   "sessao_sha256":  "A4C8EE62A193F1D197583C583A419CE661021FCF3C5C235D36E536EE2D2D1976",
+                                   "db_sha256":  "C98360E3CF76C8DC861F4F3DDC0DBA5F943CDD87ABA8A9F4F43DC2F56B9D6D14",
+                                   "config_sha256":  "4016A21E39880EF0EB26CA9BBBBA451CC10987C04C96703D7C3A0C471335DF93"
+                               },
+    "perfil_identico":  false,
+    "nova_abre_sessao":  {
+                             "titulo":  "Example Domain — Aero",
+                             "abas":  [
+                                          "https://example.com/",
+                                          "https://www.rust-lang.org/"
+                                      ]
+                         },
+    "verificacao_depois":  "Atualizado: em uso 0.2.1, publicada 0.2.1",
+    "desinstalado":  true,
+    "processos_aero_restantes":  0,
+    "dados_reais_restaurados":  true
+}

@@ -1,0 +1,1904 @@
+{
+    "data":  "2026-12-25T01:04:22",
+    "aero_exe":  "<repo>\\tmp-bench\\bench-v021\\Aero\\aero.exe",
+    "aero_versao":  "0.2.1",
+    "brave_versao":  "159.1.101.68",
+    "webview2_versao":  "159.0.4402.78",
+    "repeticoes":  3,
+    "criterio_abertura":  "ms do Start-Process ate alguma janela do navegador ter titulo \u0027AeroBench *\u0027 (mesmo criterio nos dois)",
+    "criterio_processos":  "todos os processos cujo comando contem a pasta de perfil da rodada",
+    "criterio_memoria":  "ws_mb = Working Set somado; pm_mb = memoria privada (Private Bytes) somada",
+    "carga_cpu_inicio_pct":  100,
+    "carga_cpu_fim_pct":  13,
+    "resumo":  [
+                   {
+                       "navegador":  "aero",
+                       "caso":  "1-aba",
+                       "abertura_ms_mediana":  6153,
+                       "ws_mb_mediana":  438.12,
+                       "pm_mb_mediana":  137.66,
+                       "processos_mediana":  8,
+                       "cpu_parado_pct_mediana":  0.27,
+                       "fechamentos_ok":  3,
+                       "pediu_confirmacao_ao_fechar":  0,
+                       "processos_forcados_total":  0
+                   },
+                   {
+                       "navegador":  "brave",
+                       "caso":  "1-aba",
+                       "abertura_ms_mediana":  975,
+                       "ws_mb_mediana":  386.12,
+                       "pm_mb_mediana":  149.93,
+                       "processos_mediana":  7,
+                       "cpu_parado_pct_mediana":  1.54,
+                       "fechamentos_ok":  2,
+                       "pediu_confirmacao_ao_fechar":  0,
+                       "processos_forcados_total":  6
+                   },
+                   {
+                       "navegador":  "aero",
+                       "caso":  "10-abas",
+                       "abertura_ms_mediana":  3599.5,
+                       "ws_mb_mediana":  950.8,
+                       "pm_mb_mediana":  326.05,
+                       "processos_mediana":  17,
+                       "cpu_parado_pct_mediana":  null,
+                       "fechamentos_ok":  2,
+                       "pediu_confirmacao_ao_fechar":  0,
+                       "processos_forcados_total":  11
+                   },
+                   {
+                       "navegador":  "brave",
+                       "caso":  "10-abas",
+                       "abertura_ms_mediana":  1339,
+                       "ws_mb_mediana":  856.95,
+                       "pm_mb_mediana":  343.4,
+                       "processos_mediana":  16,
+                       "cpu_parado_pct_mediana":  null,
+                       "fechamentos_ok":  0,
+                       "pediu_confirmacao_ao_fechar":  3,
+                       "processos_forcados_total":  48
+                   },
+                   {
+                       "navegador":  "aero",
+                       "caso":  "10-abas-suspensao",
+                       "abertura_ms_mediana":  3198,
+                       "ws_mb_mediana":  592.84,
+                       "pm_mb_mediana":  329.57,
+                       "processos_mediana":  17,
+                       "cpu_parado_pct_mediana":  null,
+                       "fechamentos_ok":  3,
+                       "pediu_confirmacao_ao_fechar":  0,
+                       "processos_forcados_total":  0
+                   },
+                   {
+                       "navegador":  "brave",
+                       "caso":  "10-abas-suspensao",
+                       "abertura_ms_mediana":  1066,
+                       "ws_mb_mediana":  869.18,
+                       "pm_mb_mediana":  357.33,
+                       "processos_mediana":  16,
+                       "cpu_parado_pct_mediana":  null,
+                       "fechamentos_ok":  0,
+                       "pediu_confirmacao_ao_fechar":  3,
+                       "processos_forcados_total":  48
+                   }
+               ],
+    "bruto":  [
+                  {
+                      "navegador":  "aero",
+                      "caso":  "1-aba",
+                      "repeticao":  1,
+                      "tentativa":  1,
+                      "abertura_ms":  6864,
+                      "pediu_confirmacao_ao_fechar":  false,
+                      "ws_mb":  438.12,
+                      "pm_mb":  143.72,
+                      "processos":  8,
+                      "cpu_parado_pct":  0.273,
+                      "fechou_em_ms":  8874,
+                      "processos_forcados":  0,
+                      "janelas_abertas_ao_fechar":  [
+
+                                                    ],
+                      "detalhe":  [
+                                      {
+                                          "pid":  12872,
+                                          "nome":  "aero",
+                                          "ws_mb":  29.79,
+                                          "pm_mb":  4.45
+                                      },
+                                      {
+                                          "pid":  15164,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  105.54,
+                                          "pm_mb":  29.98
+                                      },
+                                      {
+                                          "pid":  12920,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  12.77,
+                                          "pm_mb":  2.29
+                                      },
+                                      {
+                                          "pid":  2520,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  40.7,
+                                          "pm_mb":  10.49
+                                      },
+                                      {
+                                          "pid":  18408,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  107.12,
+                                          "pm_mb":  45.33
+                                      },
+                                      {
+                                          "pid":  3900,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  21.77,
+                                          "pm_mb":  6.84
+                                      },
+                                      {
+                                          "pid":  14724,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  61.33,
+                                          "pm_mb":  23.16
+                                      },
+                                      {
+                                          "pid":  10668,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  59.1,
+                                          "pm_mb":  21.19
+                                      }
+                                  ]
+                  },
+                  {
+                      "navegador":  "aero",
+                      "caso":  "10-abas",
+                      "repeticao":  1,
+                      "tentativa":  1,
+                      "abertura_ms":  -1,
+                      "pediu_confirmacao_ao_fechar":  false,
+                      "ws_mb":  965.16,
+                      "pm_mb":  326.05,
+                      "processos":  17,
+                      "cpu_parado_pct":  null,
+                      "fechou_em_ms":  -1,
+                      "processos_forcados":  11,
+                      "janelas_abertas_ao_fechar":  [
+
+                                                    ],
+                      "detalhe":  [
+                                      {
+                                          "pid":  2320,
+                                          "nome":  "aero",
+                                          "ws_mb":  27.22,
+                                          "pm_mb":  4.72
+                                      },
+                                      {
+                                          "pid":  16436,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  123.88,
+                                          "pm_mb":  44
+                                      },
+                                      {
+                                          "pid":  14244,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  21.32,
+                                          "pm_mb":  3.2
+                                      },
+                                      {
+                                          "pid":  3176,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  150.58,
+                                          "pm_mb":  39.58
+                                      },
+                                      {
+                                          "pid":  10892,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  41.76,
+                                          "pm_mb":  11.29
+                                      },
+                                      {
+                                          "pid":  15900,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  22.46,
+                                          "pm_mb":  7.48
+                                      },
+                                      {
+                                          "pid":  10416,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  69.71,
+                                          "pm_mb":  26.58
+                                      },
+                                      {
+                                          "pid":  16836,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  57.37,
+                                          "pm_mb":  21.04
+                                      },
+                                      {
+                                          "pid":  16752,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  51.21,
+                                          "pm_mb":  18.56
+                                      },
+                                      {
+                                          "pid":  11616,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  51.13,
+                                          "pm_mb":  18.58
+                                      },
+                                      {
+                                          "pid":  1536,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  49.66,
+                                          "pm_mb":  18.62
+                                      },
+                                      {
+                                          "pid":  13860,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  49.57,
+                                          "pm_mb":  18.59
+                                      },
+                                      {
+                                          "pid":  12352,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  49.61,
+                                          "pm_mb":  18.66
+                                      },
+                                      {
+                                          "pid":  220,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  49.64,
+                                          "pm_mb":  18.62
+                                      },
+                                      {
+                                          "pid":  18216,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  50.2,
+                                          "pm_mb":  18.7
+                                      },
+                                      {
+                                          "pid":  2740,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  49.6,
+                                          "pm_mb":  18.61
+                                      },
+                                      {
+                                          "pid":  8052,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  50.24,
+                                          "pm_mb":  19.23
+                                      }
+                                  ]
+                  },
+                  {
+                      "navegador":  "aero",
+                      "caso":  "10-abas-suspensao",
+                      "repeticao":  1,
+                      "tentativa":  1,
+                      "abertura_ms":  -1,
+                      "pediu_confirmacao_ao_fechar":  false,
+                      "ws_mb":  668.95,
+                      "pm_mb":  325.11,
+                      "processos":  17,
+                      "cpu_parado_pct":  null,
+                      "fechou_em_ms":  8434,
+                      "processos_forcados":  0,
+                      "janelas_abertas_ao_fechar":  [
+
+                                                    ],
+                      "detalhe":  [
+                                      {
+                                          "pid":  11844,
+                                          "nome":  "aero",
+                                          "ws_mb":  27.44,
+                                          "pm_mb":  5.32
+                                      },
+                                      {
+                                          "pid":  120,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  125.88,
+                                          "pm_mb":  43.22
+                                      },
+                                      {
+                                          "pid":  2232,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  15.57,
+                                          "pm_mb":  2.88
+                                      },
+                                      {
+                                          "pid":  3248,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  148.91,
+                                          "pm_mb":  35.76
+                                      },
+                                      {
+                                          "pid":  8300,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  42.13,
+                                          "pm_mb":  11.15
+                                      },
+                                      {
+                                          "pid":  18048,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  22.67,
+                                          "pm_mb":  7.11
+                                      },
+                                      {
+                                          "pid":  16248,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  72.14,
+                                          "pm_mb":  28.32
+                                      },
+                                      {
+                                          "pid":  18128,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  57.96,
+                                          "pm_mb":  20.4
+                                      },
+                                      {
+                                          "pid":  12412,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  14.07,
+                                          "pm_mb":  19.7
+                                      },
+                                      {
+                                          "pid":  3576,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  14,
+                                          "pm_mb":  19.64
+                                      },
+                                      {
+                                          "pid":  18384,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  13.95,
+                                          "pm_mb":  19.91
+                                      },
+                                      {
+                                          "pid":  15144,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  16.14,
+                                          "pm_mb":  18.64
+                                      },
+                                      {
+                                          "pid":  16472,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  15.91,
+                                          "pm_mb":  18.61
+                                      },
+                                      {
+                                          "pid":  9180,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  15.89,
+                                          "pm_mb":  18.69
+                                      },
+                                      {
+                                          "pid":  12096,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  15.6,
+                                          "pm_mb":  18.58
+                                      },
+                                      {
+                                          "pid":  17692,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  21.5,
+                                          "pm_mb":  18.73
+                                      },
+                                      {
+                                          "pid":  416,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  29.16,
+                                          "pm_mb":  18.45
+                                      }
+                                  ]
+                  },
+                  {
+                      "navegador":  "brave",
+                      "caso":  "1-aba",
+                      "repeticao":  1,
+                      "tentativa":  1,
+                      "abertura_ms":  9007,
+                      "pediu_confirmacao_ao_fechar":  false,
+                      "ws_mb":  384.17,
+                      "pm_mb":  148.99,
+                      "processos":  8,
+                      "cpu_parado_pct":  0.938,
+                      "fechou_em_ms":  -1,
+                      "processos_forcados":  6,
+                      "janelas_abertas_ao_fechar":  [
+
+                                                    ],
+                      "detalhe":  [
+                                      {
+                                          "pid":  4228,
+                                          "nome":  "brave",
+                                          "ws_mb":  142.92,
+                                          "pm_mb":  46.51
+                                      },
+                                      {
+                                          "pid":  16648,
+                                          "nome":  "brave",
+                                          "ws_mb":  10.05,
+                                          "pm_mb":  2.28
+                                      },
+                                      {
+                                          "pid":  17636,
+                                          "nome":  "brave",
+                                          "ws_mb":  75.84,
+                                          "pm_mb":  36.41
+                                      },
+                                      {
+                                          "pid":  18084,
+                                          "nome":  "brave",
+                                          "ws_mb":  49.96,
+                                          "pm_mb":  21.73
+                                      },
+                                      {
+                                          "pid":  6324,
+                                          "nome":  "brave",
+                                          "ws_mb":  17.7,
+                                          "pm_mb":  7.75
+                                      },
+                                      {
+                                          "pid":  6316,
+                                          "nome":  "brave",
+                                          "ws_mb":  7.4,
+                                          "pm_mb":  6.06
+                                      },
+                                      {
+                                          "pid":  16496,
+                                          "nome":  "brave",
+                                          "ws_mb":  59.91,
+                                          "pm_mb":  20.09
+                                      },
+                                      {
+                                          "pid":  11404,
+                                          "nome":  "brave",
+                                          "ws_mb":  20.38,
+                                          "pm_mb":  8.16
+                                      }
+                                  ]
+                  },
+                  {
+                      "navegador":  "brave",
+                      "caso":  "10-abas",
+                      "repeticao":  1,
+                      "tentativa":  1,
+                      "abertura_ms":  1275,
+                      "pediu_confirmacao_ao_fechar":  true,
+                      "ws_mb":  831.03,
+                      "pm_mb":  310.49,
+                      "processos":  16,
+                      "cpu_parado_pct":  null,
+                      "fechou_em_ms":  -1,
+                      "processos_forcados":  16,
+                      "janelas_abertas_ao_fechar":  [
+                                                        "Chrome_WidgetWin_1 | ",
+                                                        "Chrome_WidgetWin_1 | AeroBench 1 - Brave"
+                                                    ],
+                      "detalhe":  [
+                                      {
+                                          "pid":  15196,
+                                          "nome":  "brave",
+                                          "ws_mb":  159.27,
+                                          "pm_mb":  56.9
+                                      },
+                                      {
+                                          "pid":  2136,
+                                          "nome":  "brave",
+                                          "ws_mb":  10.11,
+                                          "pm_mb":  2.36
+                                      },
+                                      {
+                                          "pid":  15648,
+                                          "nome":  "brave",
+                                          "ws_mb":  76.18,
+                                          "pm_mb":  36.69
+                                      },
+                                      {
+                                          "pid":  4856,
+                                          "nome":  "brave",
+                                          "ws_mb":  38.43,
+                                          "pm_mb":  12.96
+                                      },
+                                      {
+                                          "pid":  14364,
+                                          "nome":  "brave",
+                                          "ws_mb":  17.95,
+                                          "pm_mb":  7.98
+                                      },
+                                      {
+                                          "pid":  1144,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.82,
+                                          "pm_mb":  17.59
+                                      },
+                                      {
+                                          "pid":  6472,
+                                          "nome":  "brave",
+                                          "ws_mb":  60.3,
+                                          "pm_mb":  20.32
+                                      },
+                                      {
+                                          "pid":  15704,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.67,
+                                          "pm_mb":  17.45
+                                      },
+                                      {
+                                          "pid":  15404,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.81,
+                                          "pm_mb":  17.55
+                                      },
+                                      {
+                                          "pid":  12632,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.66,
+                                          "pm_mb":  17.41
+                                      },
+                                      {
+                                          "pid":  6036,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.77,
+                                          "pm_mb":  17.5
+                                      },
+                                      {
+                                          "pid":  17708,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.78,
+                                          "pm_mb":  17.54
+                                      },
+                                      {
+                                          "pid":  17596,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.71,
+                                          "pm_mb":  17.47
+                                      },
+                                      {
+                                          "pid":  16288,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.75,
+                                          "pm_mb":  17.49
+                                      },
+                                      {
+                                          "pid":  9368,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.72,
+                                          "pm_mb":  18.58
+                                      },
+                                      {
+                                          "pid":  13932,
+                                          "nome":  "brave",
+                                          "ws_mb":  30.12,
+                                          "pm_mb":  14.72
+                                      }
+                                  ]
+                  },
+                  {
+                      "navegador":  "brave",
+                      "caso":  "10-abas-suspensao",
+                      "repeticao":  1,
+                      "tentativa":  1,
+                      "abertura_ms":  1233,
+                      "pediu_confirmacao_ao_fechar":  true,
+                      "ws_mb":  869.18,
+                      "pm_mb":  356.83,
+                      "processos":  16,
+                      "cpu_parado_pct":  null,
+                      "fechou_em_ms":  -1,
+                      "processos_forcados":  16,
+                      "janelas_abertas_ao_fechar":  [
+                                                        "Chrome_WidgetWin_1 | ",
+                                                        "Chrome_WidgetWin_1 | AeroBench 1 - Brave"
+                                                    ],
+                      "detalhe":  [
+                                      {
+                                          "pid":  12256,
+                                          "nome":  "brave",
+                                          "ws_mb":  200.97,
+                                          "pm_mb":  102.06
+                                      },
+                                      {
+                                          "pid":  12856,
+                                          "nome":  "brave",
+                                          "ws_mb":  10.08,
+                                          "pm_mb":  2.32
+                                      },
+                                      {
+                                          "pid":  15760,
+                                          "nome":  "brave",
+                                          "ws_mb":  75.25,
+                                          "pm_mb":  37.53
+                                      },
+                                      {
+                                          "pid":  16904,
+                                          "nome":  "brave",
+                                          "ws_mb":  37.01,
+                                          "pm_mb":  12.24
+                                      },
+                                      {
+                                          "pid":  5220,
+                                          "nome":  "brave",
+                                          "ws_mb":  18.07,
+                                          "pm_mb":  7.95
+                                      },
+                                      {
+                                          "pid":  1716,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.73,
+                                          "pm_mb":  18.58
+                                      },
+                                      {
+                                          "pid":  2004,
+                                          "nome":  "brave",
+                                          "ws_mb":  60.33,
+                                          "pm_mb":  20.29
+                                      },
+                                      {
+                                          "pid":  6240,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.73,
+                                          "pm_mb":  17.55
+                                      },
+                                      {
+                                          "pid":  13024,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.78,
+                                          "pm_mb":  17.55
+                                      },
+                                      {
+                                          "pid":  11116,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.67,
+                                          "pm_mb":  17.4
+                                      },
+                                      {
+                                          "pid":  12388,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.7,
+                                          "pm_mb":  17.49
+                                      },
+                                      {
+                                          "pid":  13204,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.71,
+                                          "pm_mb":  17.42
+                                      },
+                                      {
+                                          "pid":  13448,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.66,
+                                          "pm_mb":  18.47
+                                      },
+                                      {
+                                          "pid":  1288,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.67,
+                                          "pm_mb":  18.41
+                                      },
+                                      {
+                                          "pid":  13984,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.67,
+                                          "pm_mb":  17.52
+                                      },
+                                      {
+                                          "pid":  2400,
+                                          "nome":  "brave",
+                                          "ws_mb":  29.16,
+                                          "pm_mb":  14.05
+                                      }
+                                  ]
+                  },
+                  {
+                      "navegador":  "aero",
+                      "caso":  "1-aba",
+                      "repeticao":  2,
+                      "tentativa":  1,
+                      "abertura_ms":  6153,
+                      "pediu_confirmacao_ao_fechar":  false,
+                      "ws_mb":  426.84,
+                      "pm_mb":  136.79,
+                      "processos":  8,
+                      "cpu_parado_pct":  0.312,
+                      "fechou_em_ms":  6723,
+                      "processos_forcados":  0,
+                      "janelas_abertas_ao_fechar":  [
+
+                                                    ],
+                      "detalhe":  [
+                                      {
+                                          "pid":  11796,
+                                          "nome":  "aero",
+                                          "ws_mb":  26.75,
+                                          "pm_mb":  5.26
+                                      },
+                                      {
+                                          "pid":  18048,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  105.17,
+                                          "pm_mb":  30.18
+                                      },
+                                      {
+                                          "pid":  14752,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  12.78,
+                                          "pm_mb":  2.29
+                                      },
+                                      {
+                                          "pid":  8808,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  40.77,
+                                          "pm_mb":  10.51
+                                      },
+                                      {
+                                          "pid":  12660,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  100.05,
+                                          "pm_mb":  38.94
+                                      },
+                                      {
+                                          "pid":  13260,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  21.77,
+                                          "pm_mb":  6.85
+                                      },
+                                      {
+                                          "pid":  16348,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  61.14,
+                                          "pm_mb":  22.95
+                                      },
+                                      {
+                                          "pid":  14104,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  58.41,
+                                          "pm_mb":  19.81
+                                      }
+                                  ]
+                  },
+                  {
+                      "navegador":  "aero",
+                      "caso":  "10-abas",
+                      "repeticao":  2,
+                      "tentativa":  1,
+                      "abertura_ms":  4246,
+                      "pediu_confirmacao_ao_fechar":  false,
+                      "ws_mb":  950.04,
+                      "pm_mb":  325.52,
+                      "processos":  17,
+                      "cpu_parado_pct":  null,
+                      "fechou_em_ms":  722,
+                      "processos_forcados":  0,
+                      "janelas_abertas_ao_fechar":  [
+
+                                                    ],
+                      "detalhe":  [
+                                      {
+                                          "pid":  13508,
+                                          "nome":  "aero",
+                                          "ws_mb":  27.41,
+                                          "pm_mb":  5.4
+                                      },
+                                      {
+                                          "pid":  17916,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  123.02,
+                                          "pm_mb":  44.7
+                                      },
+                                      {
+                                          "pid":  3384,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  12.82,
+                                          "pm_mb":  2.32
+                                      },
+                                      {
+                                          "pid":  6808,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  152.04,
+                                          "pm_mb":  40.39
+                                      },
+                                      {
+                                          "pid":  1436,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  41.48,
+                                          "pm_mb":  11.29
+                                      },
+                                      {
+                                          "pid":  3220,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  22.11,
+                                          "pm_mb":  7.11
+                                      },
+                                      {
+                                          "pid":  4856,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  68.06,
+                                          "pm_mb":  25.61
+                                      },
+                                      {
+                                          "pid":  18168,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  55.59,
+                                          "pm_mb":  19.79
+                                      },
+                                      {
+                                          "pid":  5168,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  49.67,
+                                          "pm_mb":  18.64
+                                      },
+                                      {
+                                          "pid":  4168,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  49.62,
+                                          "pm_mb":  18.61
+                                      },
+                                      {
+                                          "pid":  12348,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  49.62,
+                                          "pm_mb":  19.57
+                                      },
+                                      {
+                                          "pid":  14144,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  49.61,
+                                          "pm_mb":  18.59
+                                      },
+                                      {
+                                          "pid":  8600,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  49.61,
+                                          "pm_mb":  18.58
+                                      },
+                                      {
+                                          "pid":  17172,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  49.62,
+                                          "pm_mb":  18.6
+                                      },
+                                      {
+                                          "pid":  5724,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  49.64,
+                                          "pm_mb":  18.62
+                                      },
+                                      {
+                                          "pid":  10284,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  49.66,
+                                          "pm_mb":  18.62
+                                      },
+                                      {
+                                          "pid":  8996,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  50.48,
+                                          "pm_mb":  19.06
+                                      }
+                                  ]
+                  },
+                  {
+                      "navegador":  "aero",
+                      "caso":  "10-abas-suspensao",
+                      "repeticao":  2,
+                      "tentativa":  1,
+                      "abertura_ms":  2717,
+                      "pediu_confirmacao_ao_fechar":  false,
+                      "ws_mb":  592.84,
+                      "pm_mb":  331.53,
+                      "processos":  17,
+                      "cpu_parado_pct":  null,
+                      "fechou_em_ms":  754,
+                      "processos_forcados":  0,
+                      "janelas_abertas_ao_fechar":  [
+
+                                                    ],
+                      "detalhe":  [
+                                      {
+                                          "pid":  18016,
+                                          "nome":  "aero",
+                                          "ws_mb":  27.28,
+                                          "pm_mb":  4.71
+                                      },
+                                      {
+                                          "pid":  17476,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  127.04,
+                                          "pm_mb":  45.71
+                                      },
+                                      {
+                                          "pid":  17456,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  21.33,
+                                          "pm_mb":  3.21
+                                      },
+                                      {
+                                          "pid":  2408,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  42.94,
+                                          "pm_mb":  11.76
+                                      },
+                                      {
+                                          "pid":  13056,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  147.5,
+                                          "pm_mb":  41.18
+                                      },
+                                      {
+                                          "pid":  5352,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  21.98,
+                                          "pm_mb":  7.02
+                                      },
+                                      {
+                                          "pid":  2112,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  69.73,
+                                          "pm_mb":  25.37
+                                      },
+                                      {
+                                          "pid":  16036,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  57.1,
+                                          "pm_mb":  19.72
+                                      },
+                                      {
+                                          "pid":  14188,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  8.38,
+                                          "pm_mb":  18.54
+                                      },
+                                      {
+                                          "pid":  15028,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  8.32,
+                                          "pm_mb":  18.53
+                                      },
+                                      {
+                                          "pid":  16148,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  8.41,
+                                          "pm_mb":  19.54
+                                      },
+                                      {
+                                          "pid":  4472,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  8.45,
+                                          "pm_mb":  19.54
+                                      },
+                                      {
+                                          "pid":  17256,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  8.9,
+                                          "pm_mb":  18.51
+                                      },
+                                      {
+                                          "pid":  18104,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  8.91,
+                                          "pm_mb":  19.52
+                                      },
+                                      {
+                                          "pid":  13172,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  8.9,
+                                          "pm_mb":  19.56
+                                      },
+                                      {
+                                          "pid":  1320,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  8.82,
+                                          "pm_mb":  19.54
+                                      },
+                                      {
+                                          "pid":  16996,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  8.87,
+                                          "pm_mb":  19.56
+                                      }
+                                  ]
+                  },
+                  {
+                      "navegador":  "brave",
+                      "caso":  "1-aba",
+                      "repeticao":  2,
+                      "tentativa":  1,
+                      "abertura_ms":  961,
+                      "pediu_confirmacao_ao_fechar":  false,
+                      "ws_mb":  386.12,
+                      "pm_mb":  149.93,
+                      "processos":  7,
+                      "cpu_parado_pct":  4.18,
+                      "fechou_em_ms":  2070,
+                      "processos_forcados":  0,
+                      "janelas_abertas_ao_fechar":  [
+
+                                                    ],
+                      "detalhe":  [
+                                      {
+                                          "pid":  13180,
+                                          "nome":  "brave",
+                                          "ws_mb":  142.59,
+                                          "pm_mb":  46.1
+                                      },
+                                      {
+                                          "pid":  3952,
+                                          "nome":  "brave",
+                                          "ws_mb":  10.07,
+                                          "pm_mb":  2.32
+                                      },
+                                      {
+                                          "pid":  8808,
+                                          "nome":  "brave",
+                                          "ws_mb":  75.95,
+                                          "pm_mb":  37.14
+                                      },
+                                      {
+                                          "pid":  4824,
+                                          "nome":  "brave",
+                                          "ws_mb":  50.25,
+                                          "pm_mb":  22.04
+                                      },
+                                      {
+                                          "pid":  16928,
+                                          "nome":  "brave",
+                                          "ws_mb":  17.76,
+                                          "pm_mb":  7.78
+                                      },
+                                      {
+                                          "pid":  17956,
+                                          "nome":  "brave",
+                                          "ws_mb":  29.53,
+                                          "pm_mb":  14.41
+                                      },
+                                      {
+                                          "pid":  1304,
+                                          "nome":  "brave",
+                                          "ws_mb":  59.97,
+                                          "pm_mb":  20.14
+                                      }
+                                  ]
+                  },
+                  {
+                      "navegador":  "brave",
+                      "caso":  "10-abas",
+                      "repeticao":  2,
+                      "tentativa":  1,
+                      "abertura_ms":  11992,
+                      "pediu_confirmacao_ao_fechar":  true,
+                      "ws_mb":  872.23,
+                      "pm_mb":  357.7,
+                      "processos":  16,
+                      "cpu_parado_pct":  null,
+                      "fechou_em_ms":  -1,
+                      "processos_forcados":  16,
+                      "janelas_abertas_ao_fechar":  [
+                                                        "Chrome_WidgetWin_1 | ",
+                                                        "Chrome_WidgetWin_1 | AeroBench 1 - Brave"
+                                                    ],
+                      "detalhe":  [
+                                      {
+                                          "pid":  16700,
+                                          "nome":  "brave",
+                                          "ws_mb":  199.66,
+                                          "pm_mb":  100.12
+                                      },
+                                      {
+                                          "pid":  3808,
+                                          "nome":  "brave",
+                                          "ws_mb":  10.1,
+                                          "pm_mb":  2.35
+                                      },
+                                      {
+                                          "pid":  10208,
+                                          "nome":  "brave",
+                                          "ws_mb":  79.9,
+                                          "pm_mb":  41.22
+                                      },
+                                      {
+                                          "pid":  17632,
+                                          "nome":  "brave",
+                                          "ws_mb":  37.34,
+                                          "pm_mb":  12.73
+                                      },
+                                      {
+                                          "pid":  15384,
+                                          "nome":  "brave",
+                                          "ws_mb":  18.34,
+                                          "pm_mb":  8.41
+                                      },
+                                      {
+                                          "pid":  13664,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.61,
+                                          "pm_mb":  17.43
+                                      },
+                                      {
+                                          "pid":  13364,
+                                          "nome":  "brave",
+                                          "ws_mb":  59.95,
+                                          "pm_mb":  20.04
+                                      },
+                                      {
+                                          "pid":  14032,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.63,
+                                          "pm_mb":  17.36
+                                      },
+                                      {
+                                          "pid":  12912,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.68,
+                                          "pm_mb":  17.38
+                                      },
+                                      {
+                                          "pid":  12796,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.66,
+                                          "pm_mb":  17.44
+                                      },
+                                      {
+                                          "pid":  6500,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.62,
+                                          "pm_mb":  18.43
+                                      },
+                                      {
+                                          "pid":  11892,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.68,
+                                          "pm_mb":  17.41
+                                      },
+                                      {
+                                          "pid":  1476,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.59,
+                                          "pm_mb":  17.41
+                                      },
+                                      {
+                                          "pid":  8608,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.55,
+                                          "pm_mb":  18.34
+                                      },
+                                      {
+                                          "pid":  12644,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.66,
+                                          "pm_mb":  17.5
+                                      },
+                                      {
+                                          "pid":  13700,
+                                          "nome":  "brave",
+                                          "ws_mb":  29.26,
+                                          "pm_mb":  14.13
+                                      }
+                                  ]
+                  },
+                  {
+                      "navegador":  "brave",
+                      "caso":  "10-abas-suspensao",
+                      "repeticao":  2,
+                      "tentativa":  1,
+                      "abertura_ms":  1066,
+                      "pediu_confirmacao_ao_fechar":  true,
+                      "ws_mb":  863.82,
+                      "pm_mb":  359.93,
+                      "processos":  16,
+                      "cpu_parado_pct":  null,
+                      "fechou_em_ms":  -1,
+                      "processos_forcados":  16,
+                      "janelas_abertas_ao_fechar":  [
+                                                        "Chrome_WidgetWin_1 | ",
+                                                        "Chrome_WidgetWin_1 | AeroBench 1 - Brave"
+                                                    ],
+                      "detalhe":  [
+                                      {
+                                          "pid":  17636,
+                                          "nome":  "brave",
+                                          "ws_mb":  200.03,
+                                          "pm_mb":  101.7
+                                      },
+                                      {
+                                          "pid":  14672,
+                                          "nome":  "brave",
+                                          "ws_mb":  10,
+                                          "pm_mb":  2.27
+                                      },
+                                      {
+                                          "pid":  18028,
+                                          "nome":  "brave",
+                                          "ws_mb":  77.72,
+                                          "pm_mb":  41.97
+                                      },
+                                      {
+                                          "pid":  18284,
+                                          "nome":  "brave",
+                                          "ws_mb":  37,
+                                          "pm_mb":  12.24
+                                      },
+                                      {
+                                          "pid":  12872,
+                                          "nome":  "brave",
+                                          "ws_mb":  17.93,
+                                          "pm_mb":  7.94
+                                      },
+                                      {
+                                          "pid":  14660,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.06,
+                                          "pm_mb":  17.54
+                                      },
+                                      {
+                                          "pid":  13124,
+                                          "nome":  "brave",
+                                          "ws_mb":  59.42,
+                                          "pm_mb":  20.18
+                                      },
+                                      {
+                                          "pid":  504,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.09,
+                                          "pm_mb":  18.52
+                                      },
+                                      {
+                                          "pid":  4060,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.08,
+                                          "pm_mb":  17.48
+                                      },
+                                      {
+                                          "pid":  11416,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.77,
+                                          "pm_mb":  17.88
+                                      },
+                                      {
+                                          "pid":  12900,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.04,
+                                          "pm_mb":  17.42
+                                      },
+                                      {
+                                          "pid":  1408,
+                                          "nome":  "brave",
+                                          "ws_mb":  47.98,
+                                          "pm_mb":  17.4
+                                      },
+                                      {
+                                          "pid":  18124,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.07,
+                                          "pm_mb":  17.49
+                                      },
+                                      {
+                                          "pid":  15976,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.04,
+                                          "pm_mb":  17.42
+                                      },
+                                      {
+                                          "pid":  148,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.04,
+                                          "pm_mb":  17.41
+                                      },
+                                      {
+                                          "pid":  14808,
+                                          "nome":  "brave",
+                                          "ws_mb":  28.55,
+                                          "pm_mb":  15.04
+                                      }
+                                  ]
+                  },
+                  {
+                      "navegador":  "aero",
+                      "caso":  "1-aba",
+                      "repeticao":  3,
+                      "tentativa":  1,
+                      "abertura_ms":  1122,
+                      "pediu_confirmacao_ao_fechar":  false,
+                      "ws_mb":  438.27,
+                      "pm_mb":  137.66,
+                      "processos":  8,
+                      "cpu_parado_pct":  0.137,
+                      "fechou_em_ms":  565,
+                      "processos_forcados":  0,
+                      "janelas_abertas_ao_fechar":  [
+
+                                                    ],
+                      "detalhe":  [
+                                      {
+                                          "pid":  14160,
+                                          "nome":  "aero",
+                                          "ws_mb":  26.75,
+                                          "pm_mb":  4.28
+                                      },
+                                      {
+                                          "pid":  4324,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  107.87,
+                                          "pm_mb":  30.85
+                                      },
+                                      {
+                                          "pid":  13256,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  12.8,
+                                          "pm_mb":  2.32
+                                      },
+                                      {
+                                          "pid":  10552,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  40.7,
+                                          "pm_mb":  10.68
+                                      },
+                                      {
+                                          "pid":  1548,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  107.04,
+                                          "pm_mb":  40.38
+                                      },
+                                      {
+                                          "pid":  3808,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  21.74,
+                                          "pm_mb":  6.84
+                                      },
+                                      {
+                                          "pid":  11512,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  62.9,
+                                          "pm_mb":  22.48
+                                      },
+                                      {
+                                          "pid":  12408,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  58.46,
+                                          "pm_mb":  19.82
+                                      }
+                                  ]
+                  },
+                  {
+                      "navegador":  "aero",
+                      "caso":  "10-abas",
+                      "repeticao":  3,
+                      "tentativa":  1,
+                      "abertura_ms":  2953,
+                      "pediu_confirmacao_ao_fechar":  false,
+                      "ws_mb":  950.8,
+                      "pm_mb":  330.31,
+                      "processos":  17,
+                      "cpu_parado_pct":  null,
+                      "fechou_em_ms":  692,
+                      "processos_forcados":  0,
+                      "janelas_abertas_ao_fechar":  [
+
+                                                    ],
+                      "detalhe":  [
+                                      {
+                                          "pid":  12164,
+                                          "nome":  "aero",
+                                          "ws_mb":  27.45,
+                                          "pm_mb":  5.37
+                                      },
+                                      {
+                                          "pid":  13052,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  122.21,
+                                          "pm_mb":  44.93
+                                      },
+                                      {
+                                          "pid":  10728,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  12.81,
+                                          "pm_mb":  2.32
+                                      },
+                                      {
+                                          "pid":  12676,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  153.34,
+                                          "pm_mb":  42.83
+                                      },
+                                      {
+                                          "pid":  10448,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  41.63,
+                                          "pm_mb":  11.45
+                                      },
+                                      {
+                                          "pid":  18316,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  22.04,
+                                          "pm_mb":  7.05
+                                      },
+                                      {
+                                          "pid":  17780,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  68.24,
+                                          "pm_mb":  26.03
+                                      },
+                                      {
+                                          "pid":  7904,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  55.73,
+                                          "pm_mb":  19.84
+                                      },
+                                      {
+                                          "pid":  13492,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  50.32,
+                                          "pm_mb":  18.75
+                                      },
+                                      {
+                                          "pid":  8600,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  49.63,
+                                          "pm_mb":  19.61
+                                      },
+                                      {
+                                          "pid":  5388,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  49.66,
+                                          "pm_mb":  18.6
+                                      },
+                                      {
+                                          "pid":  5068,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  49.58,
+                                          "pm_mb":  18.58
+                                      },
+                                      {
+                                          "pid":  12400,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  49.64,
+                                          "pm_mb":  19.58
+                                      },
+                                      {
+                                          "pid":  1384,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  49.68,
+                                          "pm_mb":  18.62
+                                      },
+                                      {
+                                          "pid":  17928,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  49.6,
+                                          "pm_mb":  18.58
+                                      },
+                                      {
+                                          "pid":  15604,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  49.59,
+                                          "pm_mb":  18.56
+                                      },
+                                      {
+                                          "pid":  14104,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  49.64,
+                                          "pm_mb":  19.59
+                                      }
+                                  ]
+                  },
+                  {
+                      "navegador":  "aero",
+                      "caso":  "10-abas-suspensao",
+                      "repeticao":  3,
+                      "tentativa":  1,
+                      "abertura_ms":  3679,
+                      "pediu_confirmacao_ao_fechar":  false,
+                      "ws_mb":  588.98,
+                      "pm_mb":  329.57,
+                      "processos":  17,
+                      "cpu_parado_pct":  null,
+                      "fechou_em_ms":  1868,
+                      "processos_forcados":  0,
+                      "janelas_abertas_ao_fechar":  [
+
+                                                    ],
+                      "detalhe":  [
+                                      {
+                                          "pid":  2372,
+                                          "nome":  "aero",
+                                          "ws_mb":  27.31,
+                                          "pm_mb":  5.23
+                                      },
+                                      {
+                                          "pid":  9852,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  124.24,
+                                          "pm_mb":  45.24
+                                      },
+                                      {
+                                          "pid":  7368,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  21.34,
+                                          "pm_mb":  3.21
+                                      },
+                                      {
+                                          "pid":  14852,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  147.58,
+                                          "pm_mb":  40.58
+                                      },
+                                      {
+                                          "pid":  8652,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  41.55,
+                                          "pm_mb":  11.29
+                                      },
+                                      {
+                                          "pid":  4024,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  21.98,
+                                          "pm_mb":  7.04
+                                      },
+                                      {
+                                          "pid":  5072,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  69.95,
+                                          "pm_mb":  25.54
+                                      },
+                                      {
+                                          "pid":  6992,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  57.07,
+                                          "pm_mb":  20.69
+                                      },
+                                      {
+                                          "pid":  1696,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  8.38,
+                                          "pm_mb":  18.54
+                                      },
+                                      {
+                                          "pid":  4824,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  8.39,
+                                          "pm_mb":  19.54
+                                      },
+                                      {
+                                          "pid":  6648,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  8.36,
+                                          "pm_mb":  19.5
+                                      },
+                                      {
+                                          "pid":  15840,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  8.8,
+                                          "pm_mb":  18.52
+                                      },
+                                      {
+                                          "pid":  6184,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  8.79,
+                                          "pm_mb":  18.52
+                                      },
+                                      {
+                                          "pid":  11116,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  8.82,
+                                          "pm_mb":  19.52
+                                      },
+                                      {
+                                          "pid":  13772,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  8.72,
+                                          "pm_mb":  18.53
+                                      },
+                                      {
+                                          "pid":  17984,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  8.84,
+                                          "pm_mb":  18.55
+                                      },
+                                      {
+                                          "pid":  16288,
+                                          "nome":  "msedgewebview2",
+                                          "ws_mb":  8.85,
+                                          "pm_mb":  19.53
+                                      }
+                                  ]
+                  },
+                  {
+                      "navegador":  "brave",
+                      "caso":  "1-aba",
+                      "repeticao":  3,
+                      "tentativa":  1,
+                      "abertura_ms":  975,
+                      "pediu_confirmacao_ao_fechar":  false,
+                      "ws_mb":  402.6,
+                      "pm_mb":  169.36,
+                      "processos":  7,
+                      "cpu_parado_pct":  1.543,
+                      "fechou_em_ms":  368,
+                      "processos_forcados":  0,
+                      "janelas_abertas_ao_fechar":  [
+
+                                                    ],
+                      "detalhe":  [
+                                      {
+                                          "pid":  11180,
+                                          "nome":  "brave",
+                                          "ws_mb":  173.39,
+                                          "pm_mb":  76.31
+                                      },
+                                      {
+                                          "pid":  9184,
+                                          "nome":  "brave",
+                                          "ws_mb":  10.09,
+                                          "pm_mb":  2.34
+                                      },
+                                      {
+                                          "pid":  7736,
+                                          "nome":  "brave",
+                                          "ws_mb":  75.93,
+                                          "pm_mb":  37
+                                      },
+                                      {
+                                          "pid":  10684,
+                                          "nome":  "brave",
+                                          "ws_mb":  35.92,
+                                          "pm_mb":  11.36
+                                      },
+                                      {
+                                          "pid":  10744,
+                                          "nome":  "brave",
+                                          "ws_mb":  17.68,
+                                          "pm_mb":  7.78
+                                      },
+                                      {
+                                          "pid":  8868,
+                                          "nome":  "brave",
+                                          "ws_mb":  60.07,
+                                          "pm_mb":  20.18
+                                      },
+                                      {
+                                          "pid":  5248,
+                                          "nome":  "brave",
+                                          "ws_mb":  29.52,
+                                          "pm_mb":  14.38
+                                      }
+                                  ]
+                  },
+                  {
+                      "navegador":  "brave",
+                      "caso":  "10-abas",
+                      "repeticao":  3,
+                      "tentativa":  1,
+                      "abertura_ms":  1339,
+                      "pediu_confirmacao_ao_fechar":  true,
+                      "ws_mb":  856.95,
+                      "pm_mb":  343.4,
+                      "processos":  16,
+                      "cpu_parado_pct":  null,
+                      "fechou_em_ms":  -1,
+                      "processos_forcados":  16,
+                      "janelas_abertas_ao_fechar":  [
+                                                        "Chrome_WidgetWin_1 | ",
+                                                        "Chrome_WidgetWin_1 | AeroBench 1 - Brave"
+                                                    ],
+                      "detalhe":  [
+                                      {
+                                          "pid":  216,
+                                          "nome":  "brave",
+                                          "ws_mb":  182.75,
+                                          "pm_mb":  84.8
+                                      },
+                                      {
+                                          "pid":  16884,
+                                          "nome":  "brave",
+                                          "ws_mb":  10.11,
+                                          "pm_mb":  2.35
+                                      },
+                                      {
+                                          "pid":  3960,
+                                          "nome":  "brave",
+                                          "ws_mb":  36.8,
+                                          "pm_mb":  12.23
+                                      },
+                                      {
+                                          "pid":  17800,
+                                          "nome":  "brave",
+                                          "ws_mb":  81.32,
+                                          "pm_mb":  42.42
+                                      },
+                                      {
+                                          "pid":  5380,
+                                          "nome":  "brave",
+                                          "ws_mb":  18,
+                                          "pm_mb":  7.98
+                                      },
+                                      {
+                                          "pid":  7468,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.62,
+                                          "pm_mb":  17.41
+                                      },
+                                      {
+                                          "pid":  1332,
+                                          "nome":  "brave",
+                                          "ws_mb":  60.12,
+                                          "pm_mb":  20.11
+                                      },
+                                      {
+                                          "pid":  17432,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.72,
+                                          "pm_mb":  17.52
+                                      },
+                                      {
+                                          "pid":  14820,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.75,
+                                          "pm_mb":  17.48
+                                      },
+                                      {
+                                          "pid":  14160,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.65,
+                                          "pm_mb":  17.39
+                                      },
+                                      {
+                                          "pid":  5164,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.8,
+                                          "pm_mb":  18.59
+                                      },
+                                      {
+                                          "pid":  13936,
+                                          "nome":  "brave",
+                                          "ws_mb":  49.22,
+                                          "pm_mb":  17.86
+                                      },
+                                      {
+                                          "pid":  13588,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.64,
+                                          "pm_mb":  17.47
+                                      },
+                                      {
+                                          "pid":  15004,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.66,
+                                          "pm_mb":  17.38
+                                      },
+                                      {
+                                          "pid":  5588,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.67,
+                                          "pm_mb":  18.38
+                                      },
+                                      {
+                                          "pid":  16252,
+                                          "nome":  "brave",
+                                          "ws_mb":  29.14,
+                                          "pm_mb":  14.03
+                                      }
+                                  ]
+                  },
+                  {
+                      "navegador":  "brave",
+                      "caso":  "10-abas-suspensao",
+                      "repeticao":  3,
+                      "tentativa":  1,
+                      "abertura_ms":  956,
+                      "pediu_confirmacao_ao_fechar":  true,
+                      "ws_mb":  870.34,
+                      "pm_mb":  357.33,
+                      "processos":  16,
+                      "cpu_parado_pct":  null,
+                      "fechou_em_ms":  -1,
+                      "processos_forcados":  16,
+                      "janelas_abertas_ao_fechar":  [
+                                                        "Chrome_WidgetWin_1 | ",
+                                                        "Chrome_WidgetWin_1 | AeroBench 1 - Brave"
+                                                    ],
+                      "detalhe":  [
+                                      {
+                                          "pid":  8260,
+                                          "nome":  "brave",
+                                          "ws_mb":  200.77,
+                                          "pm_mb":  101.71
+                                      },
+                                      {
+                                          "pid":  12776,
+                                          "nome":  "brave",
+                                          "ws_mb":  10.07,
+                                          "pm_mb":  2.27
+                                      },
+                                      {
+                                          "pid":  10408,
+                                          "nome":  "brave",
+                                          "ws_mb":  76.45,
+                                          "pm_mb":  39.7
+                                      },
+                                      {
+                                          "pid":  10976,
+                                          "nome":  "brave",
+                                          "ws_mb":  37.16,
+                                          "pm_mb":  12.26
+                                      },
+                                      {
+                                          "pid":  17220,
+                                          "nome":  "brave",
+                                          "ws_mb":  18.03,
+                                          "pm_mb":  7.92
+                                      },
+                                      {
+                                          "pid":  5036,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.73,
+                                          "pm_mb":  17.46
+                                      },
+                                      {
+                                          "pid":  13448,
+                                          "nome":  "brave",
+                                          "ws_mb":  60.21,
+                                          "pm_mb":  20.16
+                                      },
+                                      {
+                                          "pid":  16044,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.69,
+                                          "pm_mb":  17.44
+                                      },
+                                      {
+                                          "pid":  1500,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.71,
+                                          "pm_mb":  17.43
+                                      },
+                                      {
+                                          "pid":  17664,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.76,
+                                          "pm_mb":  17.55
+                                      },
+                                      {
+                                          "pid":  14768,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.7,
+                                          "pm_mb":  17.42
+                                      },
+                                      {
+                                          "pid":  15384,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.73,
+                                          "pm_mb":  18.52
+                                      },
+                                      {
+                                          "pid":  16576,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.75,
+                                          "pm_mb":  18.52
+                                      },
+                                      {
+                                          "pid":  15804,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.72,
+                                          "pm_mb":  17.52
+                                      },
+                                      {
+                                          "pid":  7972,
+                                          "nome":  "brave",
+                                          "ws_mb":  48.68,
+                                          "pm_mb":  17.39
+                                      },
+                                      {
+                                          "pid":  17448,
+                                          "nome":  "brave",
+                                          "ws_mb":  29.18,
+                                          "pm_mb":  14.06
+                                      }
+                                  ]
+                  }
+              ],
+    "tentativas_invalidas":  [
+
+                             ]
+}

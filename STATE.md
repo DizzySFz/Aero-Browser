@@ -2,7 +2,7 @@
 
 **Última atualização:** 2026-12-25 (distribuição pública v0.2.0)
 **Marco atual:** M0 → D1 (redesenho visual) → M1 concluído → M2 concluído → M3 concluído → M4 concluído → M5 concluído → **Distribuição pública (código aberto + GitHub Releases)**
-**Versão atual:** `0.2.1` · **Repositório:** https://github.com/DizzySFz/Aero-Browser (público) · **Última release:** ver seção abaixo
+**Versão atual:** `0.2.1` · **Repositório:** https://github.com/DizzySFz/Aero-Browser (público) · **Última release:** https://github.com/DizzySFz/Aero-Browser/releases/tag/v0.2.1
 
 ## Ambiente verificado
 - SO: Windows 11 (`10.0.26200.0`), 64 bits
@@ -195,5 +195,19 @@ Retomada pedida por João (prompt "executável para baixar, código aberto no Gi
 
 - [x] `main` publicada; CI de testes passou no GitHub (run 51716016525). Tag `v0.2.0` enviada: o empacotamento passou no Actions, mas a etapa de conferência falhou por erro de sintaxe meu (`"Falta $n: ..."` é variável inválida no PowerShell); nenhuma release foi criada. Corrigido e todos os blocos do workflow passaram no analisador do PowerShell; republicado como `v0.2.1` (mesmo navegador), sem apagar a tag pública `v0.2.0`.
 
+- [x] **Release publicada:** https://github.com/DizzySFz/Aero-Browser/releases/tag/v0.2.1 (Actions run 51717949140, todos os passos verdes). Arquivos baixados de novo e conferidos com `sha256sum -c`:
+  - `Aero-Setup-x64.exe`: 3.975.249 bytes, `695bcc142b2ce4ac9674cb83ecf19c76e0896a9926371c187a9f95207dca2c8f`
+  - `Aero-Portable-x64.zip`: 2.768.048 bytes, `a465b5b6be6212ef0d4c06bab37a23b016bb464583713e83de2e1ea8f618aedc`
+  - `SHA256SUMS.txt`: 173 bytes
+- [x] **Atualização real de ponta a ponta** (`scripts/teste-atualizacao-github.ps1` → `docs/teste-atualizacao-github-dados.json`): 0.1.9 instalada → aviso "Aero 0.2.1 disponível" apareceu sozinho ao abrir (print `docs/prints/atualizacao-disponivel.png`) → download da release oficial, SHA-256 conferido → instalador rodou com os parâmetros do botão → exe virou 0.2.1 na mesma pasta → o instalador reabriu o Aero 0.2.1 (processo filho do instalador, conferido à mão) → sessão e configuração com SHA-256 idênticos, a 0.2.1 reabriu as 2 abas da sessão → `--verificar-atualizacao` diz "Atualizado: em uso 0.2.1, publicada 0.2.1". Dados reais do João em backup e restaurados.
+  - Limitação do teste: o hash do `aero.db` mudou porque o roteiro abriu o Aero (que grava histórico) depois de tirar a referência; favoritos não foram semeados à parte. Roteiro corrigido (referência logo antes de instalar; espera só o instalador, não o Aero reaberto). Não rodado de novo.
+- [x] **Benchmark com o exe da release v0.2.1 x Brave 159.1.101.68** (`docs/benchmark-v0.2.1-dados.json`, 3 repetições). **Atenção: o PC estava com CPU a 100% no início (13% no fim)**, então os tempos de abertura desta rodada não são comparáveis; refazer com o PC parado.
+  - 1 aba, memória privada somada: Aero **137,7 MB** x Brave 149,9 MB. Working set somado: Aero **438,1 MB** x Brave 386,1 MB (Aero perde). CPU parado: Aero 0,27% x Brave 1,54%.
+  - Abertura 1 aba (crua): Aero 6864 / 6153 / 1122 ms; Brave 9007 / 961 / 975 ms. Mediana Aero 6153 x Brave 975 (Aero perde nesta rodada, sob carga).
+  - 10 abas: privada Aero 326,1 x Brave 343,4 MB; com suspensão: working set Aero 592,8 x Brave 869,2 MB.
+  - Fechamento: Aero fechou sozinho em 8 de 9 rodadas (1 rodada de 10 abas precisou forçar 11 processos); Brave pediu confirmação ao fechar 10 abas e precisou ser forçado.
+- Detalhe visual visto no print: a barra de rolagem da caixa de notas do aviso de atualização fica clara no tema escuro. Corrigir na próxima versão.
+- SmartScreen: não observado por automação (download via curl não grava a marca da internet). Esperado: aviso "Editor desconhecido" porque os arquivos são `NotSigned`. Documentado no README e nas notas da release.
+
 ## Próximo passo exato
-Publicar a tag `v0.2.1`, acompanhar o GitHub Actions até a release existir com os 3 arquivos, e testar a atualização ponta a ponta (versão de teste 0.1.9 → release oficial v0.2.1). Depois: João baixa da página de Releases, testa e relata com print.
+João baixa de https://github.com/DizzySFz/Aero-Browser/releases/latest e segue `docs/roteiro-teste-joao.md` (5 min), relatando com print. Em paralelo do lado técnico: refazer o benchmark com o PC parado, corrigir a barra de rolagem clara do aviso de atualização e investigar a saída sozinha vista 1 vez no YouTube.
