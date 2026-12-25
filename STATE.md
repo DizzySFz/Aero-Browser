@@ -206,8 +206,14 @@ Retomada pedida por João (prompt "executável para baixar, código aberto no Gi
   - Abertura 1 aba (crua): Aero 6864 / 6153 / 1122 ms; Brave 9007 / 961 / 975 ms. Mediana Aero 6153 x Brave 975 (Aero perde nesta rodada, sob carga).
   - 10 abas: privada Aero 326,1 x Brave 343,4 MB; com suspensão: working set Aero 592,8 x Brave 869,2 MB.
   - Fechamento: Aero fechou sozinho em 8 de 9 rodadas (1 rodada de 10 abas precisou forçar 11 processos); Brave pediu confirmação ao fechar 10 abas e precisou ser forçado.
+- [x] **Benchmark refeito (2026-12-25, `docs/benchmark-v0.2.1-dados-pc-parado.json`)**, mesmo exe da release v0.2.1, Brave 159.1.101.68, 3 repetições. Carga antes de começar: 3–32% (amostras de 2 s); o script registrou 48% no início e 58% no fim (outras sessões e o Brave pessoal do João abertos; não fechados). Mais confiável que a rodada anterior, mas não é PC ocioso de laboratório.
+  - **1 aba** (mediana): abertura Aero **1450 ms** x Brave **1060 ms** (Aero perde; crus Aero 2231/1450/1205, Brave 2123/976/1060). Memória privada Aero **137,3 MB** x Brave 168,7 MB (Aero ganha). Working set Aero 438,8 x Brave 399,4 MB (Aero perde). CPU parado Aero **0,16%** x Brave 1,60%.
+  - **10 abas:** abertura Aero 2360 x Brave 1084 ms (Aero perde); privada Aero 328,5 x Brave 359,7 MB; working set Aero 950,6 x Brave 873,7 MB.
+  - **10 abas com suspensão:** working set Aero **590,6** x Brave 874,1 MB; privada 330,6 x 359,2 MB.
+  - Fechamento: Aero 9/9 sem forçar processo (0,7–2,4 s); Brave pediu confirmação ao fechar 10 abas e foi forçado nas 6 rodadas de 10 abas.
+  - Metas do AGENTS.md: abertura < 1 s **não atingida** (1,45 s); < 150 MB com 1 aba **atingida só em memória privada** (137 MB), working set somado 439 MB **estoura**.
 - Detalhe visual visto no print: a barra de rolagem da caixa de notas do aviso de atualização fica clara no tema escuro. Corrigir na próxima versão.
 - SmartScreen: não observado por automação (download via curl não grava a marca da internet). Esperado: aviso "Editor desconhecido" porque os arquivos são `NotSigned`. Documentado no README e nas notas da release.
 
 ## Próximo passo exato
-João baixa de https://github.com/DizzySFz/Aero-Browser/releases/latest e segue `docs/roteiro-teste-joao.md` (5 min), relatando com print. Em paralelo do lado técnico: refazer o benchmark com o PC parado, corrigir a barra de rolagem clara do aviso de atualização e investigar a saída sozinha vista 1 vez no YouTube.
+João baixa de https://github.com/DizzySFz/Aero-Browser/releases/latest e segue `docs/roteiro-teste-joao.md` (5 min), relatando com print. Em paralelo do lado técnico: corrigir a barra de rolagem clara do aviso de atualização e investigar a saída sozinha vista 1 vez no YouTube.
