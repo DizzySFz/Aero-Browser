@@ -2,7 +2,7 @@
 
 **Última atualização:** 2026-12-25 (distribuição pública v0.2.0)
 **Marco atual:** M0 → D1 (redesenho visual) → M1 concluído → M2 concluído → M3 concluído → M4 concluído → M5 concluído → **Distribuição pública (código aberto + GitHub Releases)**
-**Versão atual:** `0.2.0` · **Repositório:** https://github.com/DizzySFz/Aero-Browser (público) · **Última release:** ver seção abaixo
+**Versão atual:** `0.2.1` · **Repositório:** https://github.com/DizzySFz/Aero-Browser (público) · **Última release:** ver seção abaixo
 
 ## Ambiente verificado
 - SO: Windows 11 (`10.0.26200.0`), 64 bits
@@ -193,5 +193,7 @@ Retomada pedida por João (prompt "executável para baixar, código aberto no Gi
 - **Decisão de João:** chave Ed25519 de publicação (e/ou certificado Authenticode) e hospedagem de atualização online. Até lá a URL fica vazia e só o SHA-256 é conferido.
 - **Melhorias possíveis:** abertura mais rápida (o Aero perde do Brave), criação preguiçosa de WebViews também no modo de 10 abas, Working Set com tudo carregado, miniaturas reais de abas.
 
+- [x] `main` publicada; CI de testes passou no GitHub (run 51716016525). Tag `v0.2.0` enviada: o empacotamento passou no Actions, mas a etapa de conferência falhou por erro de sintaxe meu (`"Falta $n: ..."` é variável inválida no PowerShell); nenhuma release foi criada. Corrigido e todos os blocos do workflow passaram no analisador do PowerShell; republicado como `v0.2.1` (mesmo navegador), sem apagar a tag pública `v0.2.0`.
+
 ## Próximo passo exato
-Publicar a `main` limpa e a tag `v0.2.0`, acompanhar o GitHub Actions até a release existir com os 3 arquivos, e testar a atualização ponta a ponta (versão de teste 0.1.9 → release oficial v0.2.0). Depois: João baixa da página de Releases, testa e relata com print.
+Publicar a tag `v0.2.1`, acompanhar o GitHub Actions até a release existir com os 3 arquivos, e testar a atualização ponta a ponta (versão de teste 0.1.9 → release oficial v0.2.1). Depois: João baixa da página de Releases, testa e relata com print.

@@ -76,7 +76,7 @@ jobs:
         run: |
           foreach ($n in "Aero-Setup-x64.exe","Aero-Portable-x64.zip","SHA256SUMS.txt") {
             $f = Join-Path dist $n
-            if (-not (Test-Path $f) -or (Get-Item $f).Length -eq 0) { throw "Falta $n: release não será publicada" }
+            if (-not (Test-Path $f) -or (Get-Item $f).Length -eq 0) { throw "Falta ${n}: release não será publicada" }
           }
           Get-Content dist/SHA256SUMS.txt
 

@@ -37,7 +37,7 @@ dependencies = [
 
 [[package]]
 name = "aero"
-version = "0.2.0"
+version = "0.2.1"
 dependencies = [
  "aero-core",
  "aero-platform",
@@ -49,7 +49,7 @@ dependencies = [
 
 [[package]]
 name = "aero-core"
-version = "0.2.0"
+version = "0.2.1"
 dependencies = [
  "adblock",
  "anyhow",
@@ -64,7 +64,7 @@ dependencies = [
 
 [[package]]
 name = "aero-platform"
-version = "0.2.0"
+version = "0.2.1"
 dependencies = [
  "aero-core",
  "anyhow",
@@ -72,7 +72,7 @@ dependencies = [
 
 [[package]]
 name = "aero-win"
-version = "0.2.0"
+version = "0.2.1"
 dependencies = [
  "aero-core",
  "aero-platform",
